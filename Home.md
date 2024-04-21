@@ -18,6 +18,27 @@ Das Ganze wird physisch am besten mit einem Raspi realisiert. Der hat sogar 2 UA
 
 Aktuell sind **MQTT** und Ascii- oder Hex-Strings über **TCP/IP** in der Pipeline. Eingebaut ist auch eine **Polling Liste**, mit der die gelisteten Datenpunkte zyklisch ausgelesen und auch gleich an den MQTT Broker gepostet werden. Nebenbei können diese gepollten Werte auch in eine csv Datei für [Viessdata](https://github.com/philippoo66/ViessData21/wiki/ViessData-2.1) geschrieben werden, dann muss Viessdata nicht die ganze Zeit laufen, und man hat trotzdem die gewohnte Grafik da drin. Sowas kann man sich natürlich auch aus den den MQTT geposteten Daten basteln.
 
+### Syntax
+
+Die Lese- oder Schreib-**Anfragen** werden im einfachsten Fall sozusagen in Klartext formuliert:
+
+* read;\<Datenpunktadresse\>;\<Anzahl Bytes\>;\<Skalierung\>;\<vorzeichenbehaftet\>
+* write;\<Datenpunktadresse\>;\<Anzahl Bytes\>;\<Wert\>;\<Skalierung\>;\<vorzeichenbehaftet\>
+
+Bei Daten, die schlecht so darzustellen sind, vornehmlich längere Daten wie Schaltzeitenarrays oder sowas, gibt es noch
+
+* raw;\<Netto-Daten-Hex-String\>
+
+Für 'Maschinenkommunikation', vornehmich zur Kompatibilität mit Programmen, die früher das Optolinkprotokoll über die serielle Schnittstelle realisiert haben, und für 'spezielle Aufgaben', gibt es noch die 'full-raw' Variante
+
+* \<vollständige Telegrammdaten als Hex-String\>
+
+Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mittels einer 'Ruhe-seit-letztem-Empfang-Zeit' oder eines Timeouts bei garkeiner Antwort identifiziert wird. Die Kommunikaion ist also langsamer als mit einer Identifikation des Telegramm-Endes nach formalen Kriterien und verzögert entsprechend den gesamten Ablauf.
+
+Die **Antwort**  {beschreibe ich dann morgen...}
+
+
+
 
 
  
