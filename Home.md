@@ -33,7 +33,7 @@ Für 'Maschinenkommunikation', vornehmich zur Kompatibilität mit Programmen, di
 
 * \<vollständige Telegrammdaten als Hex-String\>
 
-Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mittels einer 'Ruhe-seit-letztem-Empfang-Zeit' oder eines Timeouts bei garkeiner Antwort identifiziert wird. Die Kommunikaion ist also langsamer als mit einer Identifikation des Telegramm-Endes nach formalen Kriterien und verzögert entsprechend den gesamten Ablauf.
+Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mittels einer 'Ruhe-seit-letztem-Empfang-Zeit' oder eines Timeouts bei garkeiner Antwort identifiziert wird. Die Kommunikaion ist also langsamer als mit einer Identifikation des Telegramm-Endes anhand formaler Kriterien und verzögert entsprechend den gesamten Ablauf.
 
 Die **Antwort**  {beschreibe ich dann morgen...}
 
