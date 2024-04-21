@@ -25,11 +25,11 @@ Die Lese- oder Schreib-**Anfragen** werden im einfachsten Fall sozusagen in Klar
 * read;\<Datenpunktadresse\>;\<Anzahl Bytes\>;\<Skalierung\>;\<vorzeichenbehaftet\>
 * write;\<Datenpunktadresse\>;\<Anzahl Bytes\>;\<Wert\>;\<Skalierung\>;\<vorzeichenbehaftet\>
 
-Bei Daten, die schlecht so darzustellen sind, vornehmlich längere Daten wie Schaltzeitenarrays oder sowas, gibt es noch
+Vornehmich für 'Maschinenkommunikation', z.B. zur Kompatibilität mit Programmen, die früher das Optolinkprotokoll über die serielle Schnittstelle realisiert haben, gibt es die raw Variante
 
-* raw;\<Datenpunktadresse\>;\<Netto-Daten-Hex-String\>
+* raw;\<Optolink-Telegram-Daten-Hex-String\>
 
-Für 'Maschinenkommunikation', vornehmich zur Kompatibilität mit Programmen, die früher das Optolinkprotokoll über die serielle Schnittstelle realisiert haben, und für 'spezielle Aufgaben', gibt es noch die 'full-raw' Variante
+und für 'spezielle Aufgaben' gibt es noch die 'full-raw' Variante
 
 * \<vollständige Telegrammdaten als Hex-String\>
 
