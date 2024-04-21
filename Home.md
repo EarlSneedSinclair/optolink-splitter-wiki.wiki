@@ -27,7 +27,7 @@ Die Lese- oder Schreib-**Anfragen** werden im einfachsten Fall sozusagen in Klar
 
 Bei Daten, die schlecht so darzustellen sind, vornehmlich längere Daten wie Schaltzeitenarrays oder sowas, gibt es noch
 
-* raw;\<Netto-Daten-Hex-String\>
+* raw;\<Datenpunktadresse\>;\<Netto-Daten-Hex-String\>
 
 Für 'Maschinenkommunikation', vornehmich zur Kompatibilität mit Programmen, die früher das Optolinkprotokoll über die serielle Schnittstelle realisiert haben, und für 'spezielle Aufgaben', gibt es noch die 'full-raw' Variante
 
