@@ -22,8 +22,8 @@ Aktuell sind **MQTT** und Ascii- oder Hex-Strings über **TCP/IP** in der Pipeli
 
 Die Lese- oder Schreib-**Anfragen** werden im einfachsten Fall sozusagen in Klartext formuliert:
 
-* read;\<Datenpunktadresse\>;\<Anzahl Bytes\>;\<Skalierung\>;\<vorzeichenbehaftet\>
-* write;\<Datenpunktadresse\>;\<Anzahl Bytes\>;\<Wert\>;\<Skalierung\>;\<vorzeichenbehaftet\>
+* read;\<Datenpunktadresse\>;\<Anzahl Bytes\>[;\<Skalierung\>[;\<vorzeichenbehaftet\>]]
+* write;\<Datenpunktadresse\>;\<Anzahl Bytes\>;\<Wert\>[;\<Skalierung\>;[\<vorzeichenbehaftet\>]]
 
 Vornehmich für 'Maschinenkommunikation', z.B. zur Kompatibilität mit Programmen, die früher das Optolinkprotokoll über die serielle Schnittstelle realisiert haben, gibt es die raw Variante
 
@@ -31,9 +31,9 @@ Vornehmich für 'Maschinenkommunikation', z.B. zur Kompatibilität mit Programme
 
 und für 'spezielle Aufgaben' gibt es noch die 'full-raw' Variante
 
-* \<vollständige Telegrammdaten als Hex-String\>
+* \<Optolink-Telegram-Daten-Hex-String\>
 
-Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mittels einer 'Ruhe-seit-letztem-Empfang-Zeit' oder eines Timeouts bei garkeiner Antwort identifiziert wird. Die Kommunikaion ist also langsamer als mit einer Identifikation des Telegramm-Endes anhand formaler Kriterien und verzögert entsprechend den gesamten Ablauf.
+Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mittels einer 'Ruhe-seit-letztem-Empfang-Zeit' oder eines Timeouts bei garkeiner Antwort identifiziert wird. Die Kommunikaion ist also langsamer als mit einer Identifikation des Telegramm-Endes anhand formaler Kriterien und verzögert entsprechend den gesamten Ablauf. Dafür müsste damit auch das ältere KW Protokoll der das ganz alte GWG Protokoll gehen (nicht getestet)
 
 Die **Antwort**  {beschreibe ich dann morgen...}
 
