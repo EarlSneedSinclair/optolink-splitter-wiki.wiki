@@ -1,0 +1,59 @@
+## optolinkvs2_switch als Service
+
+Erstelle eine Dienstdatei für dein Skript. Öffne dazu eine Terminal-Sitzung und führe den folgenden Befehl aus:
+
+    sudo nano /etc/systemd/system/optolinkvs2_switch.service
+
+Füge den folgenden Inhalt in die Dienstdatei ein:
+
+```
+[Unit]
+Description=OptolinkVS2 Switch Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/pi/olswitch/optolinkvs2_switch.py
+WorkingDirectory=/home/pi/olswitch/
+Restart=always
+RestartSec=3
+User=pi
+# fuer Augabe auf dem Bildschirm
+#StandardOutput=tty
+#StandardError=tty
+
+[Install]
+WantedBy=multi-user.target
+```
+
+Datei speichern!
+
+Systemd-Konfiguration neu zu laden:
+
+    sudo systemctl daemon-reload
+
+Starten Sie den Service: Verwenden Sie den folgenden Befehl, um den Dienst zu starten:
+
+    sudo systemctl start optolinkvs2_switch
+
+um den Service zu stoppen folgender Befehl
+
+    sudo systemctl stop optolinkvs2_switch
+
+Überprüfen Sie den Status des Dienstes: 
+
+    sudo systemctl status optolinkvs2_switch
+
+## Dienst automatisch beim Systemstart starten:
+    sudo systemctl enable optolinkvs2_switch
+
+Autostart aufheben:
+
+    sudo systemctl disable optolinkvs2_switch
+
+## Systemjournal nach weiteren Informationen durchsuchen:
+
+    journalctl -u optolinkvs2_switch.service [-f]
+
+
+
