@@ -51,7 +51,7 @@ Autostart aufheben:
 
     sudo systemctl disable optolinkvs2_switch
 
-## Systemjournal nach weiteren Informationen durchsuchen:
+## Systemjournal nach Informationen durchsuchen:
 
     journalctl -u optolinkvs2_switch.service [-f]
 
