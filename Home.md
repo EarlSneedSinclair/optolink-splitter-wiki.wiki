@@ -33,7 +33,7 @@ und für 'spezielle Aufgaben' gibt es noch die 'full-raw' Variante
 
 * \<Optolink-Telegram-Daten-Hex-String\>
 
-Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mittels einer 'Ruhe-seit-letztem-Empfang-Zeit' oder eines Timeouts bei garkeiner Antwort identifiziert wird. Die Kommunikaion ist also langsamer als mit einer Identifikation des Telegramm-Endes anhand formaler Kriterien und verzögert entsprechend den gesamten Ablauf. Dafür müsste damit auch das ältere KW Protokoll der das ganz alte GWG Protokoll gehen (nicht getestet)
+Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mittels einer 'Ruhe-seit-letztem-Empfang-Zeit' oder eines Timeouts bei garkeiner Antwort identifiziert wird. Die Kommunikaion ist also langsamer als mit einer Identifikation des Telegramm-Endes anhand formaler Kriterien und verzögert entsprechend den gesamten Ablauf. Dafür müsste damit auch das ältere KW Protokoll und das ganz alte GWG Protokoll gehen (nicht getestet)
 
 Die **Antwort**  {beschreibe ich dann morgen...}
 
