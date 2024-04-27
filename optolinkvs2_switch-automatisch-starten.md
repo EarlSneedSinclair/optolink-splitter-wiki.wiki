@@ -4,7 +4,7 @@ Erstelle eine Dienstdatei für dein Skript. Öffne dazu eine Terminal-Sitzung un
 
     sudo nano /etc/systemd/system/optolinkvs2_switch.service
 
-Füge den folgenden Inhalt in die Dienstdatei ein (Pfade anpassen!):
+Füge den folgenden Inhalt in die Dienstdatei ein (Pfade anpassen und ggf User!):
 
 ```
 [Unit]
