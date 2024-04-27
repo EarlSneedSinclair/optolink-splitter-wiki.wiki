@@ -4,7 +4,7 @@ Erstelle eine Dienstdatei für dein Skript. Öffne dazu eine Terminal-Sitzung un
 
     sudo nano /etc/systemd/system/optolinkvs2_switch.service
 
-Füge den folgenden Inhalt in die Dienstdatei ein:
+Füge den folgenden Inhalt in die Dienstdatei ein (Pfade anpassen!):
 
 ```
 [Unit]
@@ -32,15 +32,15 @@ Systemd-Konfiguration neu zu laden:
 
     sudo systemctl daemon-reload
 
-Starten Sie den Service: Verwenden Sie den folgenden Befehl, um den Dienst zu starten:
+Starte den Service: Verwende den folgenden Befehl, um den Dienst zu starten:
 
     sudo systemctl start optolinkvs2_switch
 
-um den Service zu stoppen folgender Befehl
+um den Service zu stoppen folgender Befehl:
 
     sudo systemctl stop optolinkvs2_switch
 
-Überprüfen Sie den Status des Dienstes: 
+Überprüfe den Status des Dienstes: 
 
     sudo systemctl status optolinkvs2_switch
 
