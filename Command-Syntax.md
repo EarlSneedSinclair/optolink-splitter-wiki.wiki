@@ -24,9 +24,9 @@ parameter is optional. If ommitted value will get returned as hex byte string wi
 
 type: This parameter can be a number (int, float) or a string. 
 
-In this case the read data will get mutiplied by the given scale value.
+* In this case of **numerically** the read data will get mutiplied by the given scale value.
 
-If this parameter is a string, the following options are implemented:
+* If this parameter is a **string**, the following options are implemented:
 
 **`'raw'`**
 
@@ -34,11 +34,7 @@ value will get returned as hex byte string without leading '0x'.
 
 **`'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`**
 
-ByteBit Filter: see (here)[https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax/_edit#bytebit-filter]
-
-
-
-
+ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#bytebit-filter)
 
 
 ### signed
@@ -69,4 +65,4 @@ a sub-array of the data bytes starting at `starbyte` to `lastbyte` gets picked.
 
 if `mask` is given (else missing or empty string) the mask gets applied (AND junction) to the sub-array.
 
-`endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given.
+`endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask not given. 'raw' causes data being returned as hex byte string without leading '0x'.
