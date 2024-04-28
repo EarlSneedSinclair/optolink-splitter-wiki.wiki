@@ -1,6 +1,8 @@
 # Command Syntax for polling items in settings_ini
 
-`poll_items` is a list of tuples where you could add your poll items to. These items get polled cyclicly (frequency: `poll_interval`) and get published to MQTT broker and/or written to Viessdata csv.
+`poll_items` is a list of tuples where you could add your poll items to. 
+
+These items get polled cyclicly (frequency: `poll_interval`) and get published to MQTT broker and/or written to Viessdata csv.
 
 ## Entry (tuple):
 
@@ -63,6 +65,6 @@ defines if nummerical data will get converted signed or unsigned.
 
 a sub-array of the data bytes starting at `starbyte` to `lastbyte` gets picked. 
 
-if `mask` is given (else missing or empty string) the mask gets applied (AND junction) to the picked sub-array.
+if `mask` is given (else missing or empty string) the mask gets applied (bit-wise AND junction) to the picked sub-array. mask can be decimal or hex (leading '0x') integer.
 
 `endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given. 'raw' causes data being returned as hex byte string without leading '0x'.
