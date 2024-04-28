@@ -16,9 +16,29 @@ is the name of the datapoint which will get published to MQTT as `{dpname}`.
 
 type: int
 
-is the address used to read the datapoint data/value. can get entered as hex (leading 0x) or decimal.
+is the address used to read the datapoint data/value. Can get entered as hex (leading '0x') or decimal.
 
-### scale/type (optional)
+### scale/type
+
+parameter is optional. If ommitted value will get returned as hex byte string without leading '0x'.
+
+type: This parameter can be a number (int, float) or a string. 
+
+In this case the read data will get mutiplied by the given scale value.
+
+If this parameter is a string, the following options are implemented:
+
+**`'raw'`**
+
+value will get returned as hex byte string without leading '0x'.
+
+**`'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`**
+
+ByteBit Filter:
+
+a sub-array of bytes from `starbyte` to `lastbyte` gets picked. if `mask` is given 
+
+
 
 
 ### signed
