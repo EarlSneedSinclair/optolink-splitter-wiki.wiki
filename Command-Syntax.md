@@ -64,7 +64,11 @@ defines if nummerical data will get converted signed or unsigned.
 
 # Command Syntax for Requests via MQTT and TCP/IP
 
-These commands can get used to request reading or to perform writing of values from/to your Optolink device. The whole command always is a string. Command items/parts are sperated by `;`.
+These commands can get used to request reading or to perform writing of values from/to your Optolink device. 
+
+The whole command always is a string. Command items/parts are sperated by `;`. 
+
+Since it is already a string, ommit further `'` or `"` (even those will be erased on reception). Also empty spaces or line breaks get erased on reception. 
 
 ## Read Requests
 
