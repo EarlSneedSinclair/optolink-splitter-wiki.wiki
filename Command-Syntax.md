@@ -38,6 +38,10 @@ value will get returned as hex byte string without leading '0x'.
 
 ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#bytebit-filter)
 
+If ByteBit Filter is used, the item tuple may expand to
+
+`(<name>, <address>, <length>, <BitByteFilter> [, <scale/type> [, signed]])`
+
 
 ### signed
 
@@ -58,12 +62,82 @@ defines if nummerical data will get converted signed or unsigned.
     ("DeviceIdent", 0xf8, 8),
     ("DeviceIdent", 248, 8),
 
+# Command Syntax for Requests via MQTT and TCP/IP
+
+These commands can get used to request reading or to perform writing of values from/to your Optolink device. The whole command always is a string. Command items/parts are sperated by `;`.
+
+## Read Requests
+
+`<command>; <address>; <length> [; <scale/type> [; signed]]`
+
+### command
+
+may be `read` or short `r`
+
+### address, length, scale
+
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#address)
+
+### signed
+
+`True` and `true` interpreted as True, anything else interpreted as False
+
+## Write Requests (Value)
+
+`<command>; <address>; <length>; <value>`
+
+### command
+
+may be `write` or short `w`
+
+### address, length
+
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#address)
+
+### value
+
+currently only integers as to be written as byte value are supported. So in case of scaled values perform the 'reverse scaling' by yourself. E.g. a setpoint 7.3 csaled by 1/10 has to be written as 73.
+
+## Write Raw Requests (hex byte string)
+
+`<command>; <address>; <length>; <value>`
+
+This is used to write 'complex' data points.
+
+### command
+
+may be `writeraw` or short `wraw`
+
+### address, length
+
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#address)
+
+### value
+
+a hex byte string without leading '0x'
+
+
+## Examples
+
+  - read ambient temperature, scaled with sign:
+    - cmnd = read;0x0800;2;0.1;true
+    - resp = 1;2048;8.2
+
+  - read DeviceIdent as raw:
+    - cmnd = read;0xf8;8
+    - resp = 1;248;20CB1FC900000114
+
+  - write hotwater temperature stepoint:
+    - cmnd = write;0x6300;1;45
+    - resp = 1;25344;45
+
+
 
 # ByteBit Filter
 
 `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`
 
-a sub-array of the data bytes starting at `starbyte` to `lastbyte` gets picked. 
+a sub-array of the data bytes starting at `startbyte` to `lastbyte` gets picked. 
 
 if `mask` is given (else missing or empty string) the mask gets applied (bit-wise AND junction) to the picked sub-array. mask can be decimal or hex (leading '0x') integer.
 
