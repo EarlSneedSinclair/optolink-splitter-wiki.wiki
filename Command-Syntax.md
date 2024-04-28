@@ -34,9 +34,9 @@ value will get returned as hex byte string without leading '0x'.
 
 **`'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`**
 
-ByteBit Filter:
+ByteBit Filter: see (here)[https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax/_edit#bytebit-filter]
 
-a sub-array of bytes from `starbyte` to `lastbyte` gets picked. if `mask` is given 
+
 
 
 
@@ -61,3 +61,12 @@ defines if nummerical data will get converted signed or unsigned.
     ("DeviceIdent", 248, 8),
 
 
+# ByteBit Filter
+
+`'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`
+
+a sub-array of the data bytes starting at `starbyte` to `lastbyte` gets picked. 
+
+if `mask` is given (else missing or empty string) the mask gets applied (AND junction) to the sub-array.
+
+`endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given.
