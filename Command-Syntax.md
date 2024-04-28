@@ -26,9 +26,9 @@ parameter is optional. If ommitted value will get returned as hex byte string wi
 
 type: This parameter can be a number (int, float) or a string. 
 
-* In this case of a **number** the read data will get mutiplied by the given scale value.
+* In case of a **number** the read data will get mutiplied by the given scale value.
 
-* If this parameter is a **string**, the following options are implemented:
+* In case of a **string**, the following options are implemented:
 
 **`'raw'`**
 
