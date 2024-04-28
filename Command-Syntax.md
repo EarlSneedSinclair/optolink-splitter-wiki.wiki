@@ -1,0 +1,43 @@
+# Command Syntax for polling items in settings_ini
+
+`poll_items` is a list of tuples where you could add your poll items to. These items get polled cyclicly (frequency: `poll_interval`) and get published to MQTT broker and/or written to Viessdata csv.
+
+## Entry (tuple):
+
+`(<name>, <address>, <length> [, <scale/type> [, signed]])`
+
+### name
+
+type: string
+ 
+is the name of the datapoint which will get published to MQTT as `{dpname}`.
+
+### address
+
+type: int
+
+is the address used to read the datapoint data/value. can get entered as hex (leading 0x) or decimal.
+
+### scale/type (optional)
+
+
+### signed
+
+type: bool
+
+defines if nummerical data will get converted signed or unsigned.
+
+
+## Examples
+
+    ("AussenTemp", 0x0800, 2, 0.1, True),
+    ("Betriebsstunden", 0x08A7, 4, 2.7777778e-4, False),  # 1/3600
+
+    ("Frostgefahr, aktuelle RTS etc", 0x2500, 22, 'b:0:21::raw'),
+    ("Frostgefahr", 0x2500, 22, 'b:16:16::raw'),
+    ("RTS_akt", 0x2500, 22, 'b:12:13', 0.1, False),
+
+    ("DeviceIdent", 0xf8, 8),
+    ("DeviceIdent", 248, 8),
+
+
