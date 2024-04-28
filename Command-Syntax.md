@@ -63,6 +63,6 @@ defines if nummerical data will get converted signed or unsigned.
 
 a sub-array of the data bytes starting at `starbyte` to `lastbyte` gets picked. 
 
-if `mask` is given (else missing or empty string) the mask gets applied (AND junction) to the sub-array.
+if `mask` is given (else missing or empty string) the mask gets applied (AND junction) to the picked sub-array.
 
-`endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask not given. 'raw' causes data being returned as hex byte string without leading '0x'.
+`endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given. 'raw' causes data being returned as hex byte string without leading '0x'.
