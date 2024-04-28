@@ -141,7 +141,7 @@ a hex byte string without leading '0x'
 
 `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`
 
-a sub-array of the data bytes starting at `startbyte` to `lastbyte` gets picked. 
+a sub-array of the data bytes starting at `startbyte` to `lastbyte` gets picked. If no `lastbyte` is given, only `startbyte` gets picked.
 
 if `mask` is given (else missing or empty string) the mask gets applied (bit-wise AND junction) to the picked sub-array. mask can be decimal or hex (leading '0x') integer.
 
