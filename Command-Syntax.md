@@ -30,17 +30,13 @@ type: This parameter can be a number (int, float) or a string.
 
 * In case of a **string**, the following options are implemented:
 
-**`'raw'`**
+  - `'raw'`: value will get returned as hex byte string without leading '0x'.
 
-value will get returned as hex byte string without leading '0x'.
-
-**`'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`**
-
-ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#bytebit-filter)
+  - `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`: ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#bytebit-filter)
 
 If ByteBit Filter is used, the item tuple may expand to
 
-`(<name>, <address>, <length>, <BitByteFilter> [, <scale/type> [, signed]])`
+`(<name>, <address>, <length>, <ByteBitFilter> [, <scale/type> [, signed]])`
 
 
 ### signed
@@ -64,7 +60,7 @@ defines if nummerical data will get converted signed or unsigned.
 
 # Command Syntax for Requests via MQTT and TCP/IP
 
-These commands can get used to request reading or to perform writing of values from/to your Optolink device. 
+These commands can get used to request reading or writing of values from/to your Optolink device. 
 
 The whole command always is a string. Command items/parts are sperated by `;`. 
 
@@ -84,7 +80,7 @@ same as for polling items, see [here](https://github.com/philippoo66/optolink-sp
 
 ### signed
 
-`True` and `true` interpreted as True, anything else interpreted as False
+`True` and `true` interpreted as True, anything else (also ommited) interpreted as False
 
 ## Write Requests (Value)
 
@@ -120,7 +116,23 @@ same as for polling items, see [here](https://github.com/philippoo66/optolink-sp
 
 a hex byte string without leading '0x'
 
+## Response to Requests
 
+`<return_code>; <address>; <value>`
+
+### return_code
+
+- 01=success
+- 03=ErrMsg, 15=NACK, 20=UnknB0_Err, 41=STX_Err, AA=HandleLost, FD=PlLen_Err, FE=CRC_Err, FF=TimeOut (all hex)
+
+### address
+
+the datapoint address of the request
+
+### value
+
+the requested (rsp. written) value, or the payload data or full telegram in case of an error
+ 
 ## Examples
 
   - read ambient temperature, scaled with sign:
