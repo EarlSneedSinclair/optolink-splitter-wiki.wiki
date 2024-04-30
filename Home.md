@@ -37,6 +37,8 @@ Die full-raw Variante hat den Nachteil, dass das Ende des Antwort-Telegrams mitt
 
 Die **Antwort**  {beschreibe ich dann morgen...}
 
+https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax
+
 
 
 
