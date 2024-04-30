@@ -1,4 +1,4 @@
-Welcome to the optolink-splitter wiki!
+Welcome to the optolink-splitter wiki! [Einführungsvideo](https://youtu.be/95WIPFBxMsc)
 
 ![grafik](https://github.com/philippoo66/optolink-splitter/assets/122479122/97a40672-b4ec-45be-a45e-84eb1803ad5d)
 
