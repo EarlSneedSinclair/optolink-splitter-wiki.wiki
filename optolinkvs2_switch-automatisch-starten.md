@@ -28,7 +28,7 @@ WantedBy=multi-user.target
 
 Datei speichern!
 
-Systemd-Konfiguration neu zu laden:
+Dann Systemd-Konfiguration neu zu laden:
 
     sudo systemctl daemon-reload
 
