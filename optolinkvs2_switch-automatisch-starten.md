@@ -40,7 +40,7 @@ um den Service zu stoppen folgender Befehl:
 
     sudo systemctl stop optolinkvs2_switch
 
-um den Dienst zu re-starten:
+um den Dienst zu re-starten (bsw. nach Änderung in der settings_ini):
 
     sudo systemctl restart optolinkvs2_switch
 
