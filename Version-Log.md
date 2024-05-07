@@ -10,3 +10,9 @@ Address not used by Optolink to be selected and entry in settings_ini.w1sensors 
 No scaling, byte len or signed used (everything done in read_w1sensor function)
 
 04.05.2024
+
+### Version 1.1.0.1
+
+vitolog bug fix (module referece corrected)
+
+06.05.2024
