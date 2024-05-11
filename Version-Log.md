@@ -1,3 +1,12 @@
+### Version 1.1.0.1
+- buffered csv writing implemented
+  - cmd 'FlushCsv' (TCP) for immediate writing
+  - buffer_to_write added to settings_ini
+- receive_fullraw() enhanced (read_all, sleep 1ms->5ms)
+
+11.05.2024
+
+
 ## Version 1.1.0.0
 Support of reading 1-wire bus sensors implemented.
 
