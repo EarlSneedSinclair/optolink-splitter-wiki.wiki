@@ -108,7 +108,7 @@ The topics in this description should be kept in sync with the poll_items array 
 poll_items = [
     # (Name, DpAddr, Len, Scale/Type, Signed)
 
-    # Tabel for Vitocal 300-G
+    # Table for Vitocal 300-G
     ("error", 0x0491, 1, 1, False),
     ("outside_temperature", 0x0101, 2, 0.1, True),
     ("hk1_mode", 0xB000, 1, 1, False),			# betriebsart bit 4,5,6,7 comfort  bit 1 spar bit 0
