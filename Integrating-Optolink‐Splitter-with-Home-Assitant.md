@@ -38,7 +38,7 @@ def Create_Entities():
             json.dumps(config),
             retain=True
         )
-        time.sleep(1)
+        time.sleep(1)     #this is necessary to give HA some time to process the message before the next message arrives
 
 if __name__ == "__main__":
     Create_Entities()
