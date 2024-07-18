@@ -100,7 +100,7 @@ currently only integers as to be written as byte value are supported. So in case
 
 ## Write Raw Requests (hex byte string)
 
-`<command>; <address>; <length>; <value>`
+`<command>; <address>; <value>`
 
 This is used to write 'complex' data points.
 
@@ -143,10 +143,13 @@ the requested (rsp. written) value, or the payload data or full telegram in case
     - cmnd = read;0xf8;8
     - resp = 1;248;20CB1FC900000114
 
-  - write hotwater temperature stepoint:
+  - write hotwater temperature setpoint:
     - cmnd = write;0x6300;1;45
     - resp = 1;25344;45
 
+  - write heating period monday 08:30-13:00
+    - cmnd = writeraw;0x2000;4368FFFFFFFFFFFF 
+    - resp = 1;8192;4368FFFFFFFFFFFF
 
 
 # ByteBit Filter
