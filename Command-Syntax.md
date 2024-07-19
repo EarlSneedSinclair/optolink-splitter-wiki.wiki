@@ -20,6 +20,13 @@ type: int
 
 is the address used to read the datapoint data/value. Can get entered as hex (leading '0x') or decimal.
 
+### length
+
+type: int
+
+is the numer of bytes to get read
+
+
 ### scale/type
 
 parameter is optional. If ommitted value will get returned as hex byte string without leading '0x'.
