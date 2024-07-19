@@ -49,7 +49,7 @@ If ByteBit Filter is used, the item tuple may expand to
 
 type: bool
 
-defines if nummerical data will get converted signed or unsigned.
+defines if numerical data will get converted signed or unsigned. `True` and `true` interpreted as True, anything else interpreted as False
 
 
 ## Examples
