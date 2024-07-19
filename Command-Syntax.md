@@ -32,6 +32,12 @@ type: This parameter can be a number (int, float) or a string.
 
   - `'raw'`: value will get returned as hex byte string without leading '0x'.
 
+  - `'vdatetime'`: 'stupid' Viessmann date/time (w. Vitodens)
+
+  - `'unixtime'`: bytes interpreted as Unix timestamp
+
+  - `'utf8'`: bytes interpreted as utf8 string 
+
   - `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`: ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#bytebit-filter)
 
 If ByteBit Filter is used, the item tuple may expand to
