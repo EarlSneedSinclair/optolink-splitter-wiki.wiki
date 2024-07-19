@@ -24,7 +24,7 @@ is the address used to read the datapoint data/value. Can get entered as hex (le
 
 type: int
 
-is the numer of bytes to get read
+is the number of bytes to get read
 
 
 ### scale/type
