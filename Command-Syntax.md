@@ -6,7 +6,7 @@ These items get polled cyclicly (frequency: `poll_interval`) and get published t
 
 ## Entry (tuple):
 
-`(<name>, <address>, <length> [, <scale/type> [, signed]])`
+`(<name>, <address>, <length> [, <scale/type> [, <signed>]])`
 
 ### name
 
@@ -49,7 +49,7 @@ type: This parameter can be a number (int, float) or a string.
 
 If ByteBit Filter is used, the item tuple may expand to
 
-`(<name>, <address>, <length>, <ByteBitFilter> [, <scale/type> [, signed]])`
+`(<name>, <address>, <length>, <ByteBitFilter> [, <scale/type> [, <signed>]])`
 
 
 ### signed
