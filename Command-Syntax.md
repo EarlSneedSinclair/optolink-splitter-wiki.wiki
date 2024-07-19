@@ -114,7 +114,7 @@ This is used to write 'complex' data points.
 
 may be `writeraw` or short `wraw`
 
-### address, length
+### address
 
 same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#address)
 
