@@ -113,7 +113,7 @@ Drop this program in the source directory of Optolink-Splitter (it uses the mqtt
 ]
 }
 ```
-The topics in this description should be kept in sync with the poll_items array defined in the settings_ini.py file of Optolink-Splitter:
+If you do not supply a topic, an mqtt topic will be created by replacing all non-alphanumerics in the name by an underscore, making that lowercase and appending it to the base topic. If you do supply a topic, it is appended as-is to the base topic. The topics in this description should be kept in sync with the poll_items array defined in the settings_ini.py file of Optolink-Splitter:
 ```
 poll_items = [
     # (Name, DpAddr, Len, Scale/Type, Signed)
