@@ -52,7 +52,7 @@ you need to reference the vi:
 
  
 
-then paste the following content:
+then paste the following content (adjust user and folder in case):
 
  
 ```
