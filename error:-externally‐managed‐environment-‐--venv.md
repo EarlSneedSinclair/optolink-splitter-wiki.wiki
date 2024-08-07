@@ -97,7 +97,7 @@ as usual use the commands in case
 
 `sudo systemctl stop optolink-splitter.service` to stop execution
 
-`sudo systemctl restart optolink-splitter.service` to restart the script/servive e.g. after some code change
+`sudo systemctl restart optolink-splitter.service` to restart the script/service e.g. after some code change
 
 `sudo systemctl disable optolink-splitter.service` to disable auto-start on boot
 
