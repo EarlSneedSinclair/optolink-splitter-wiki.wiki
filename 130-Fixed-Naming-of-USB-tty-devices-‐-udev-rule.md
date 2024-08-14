@@ -31,7 +31,7 @@ copy & paste this (for each tty device you like to apply a name defined by you):
 SUBSYSTEM=="tty", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="2303", SYMLINK+="ttyMyPort"
 ```
 
-for serial, sometimes ATTRS{serial} works, sometimes ATTRS{iSerial} - you need have a look at how it is given and to try...
+for serial, sometimes ATTRS{serial} works, sometimes ATTRS{iSerial} works, sometimes ATTR{serial} - you need have a look at how it is given and to give it a try...
 
 save that file! afterwards you need to reload the udev rules
 
