@@ -12,5 +12,5 @@ On my Pi4 w. Debian GNU/Linux 12 (bookworm) i had to do:
 2. add `dtoverlay=pi3-miniuart-bt` in the general section
 3. `sudo reboot now`
 
-after that ttyAMA0 was available for my usage.
+after that ttyAMA0 was available for my usage. Don't ask me where I got this from (probably googel), but for me it works.
 
