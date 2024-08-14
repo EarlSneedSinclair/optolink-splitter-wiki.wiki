@@ -33,7 +33,7 @@ SUBSYSTEM=="tty", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="2303", SYMLINK+="t
 
 for serial, sometimes ATTRS{serial} works, sometimes ATTRS{iSerial} - you need have a look at how it is given and to try...
 
-afterwards you need to reload the udev rules
+save that file! afterwards you need to reload the udev rules
 
 `sudo udevadm control --reload-rules && sudo udevadm trigger`
 
