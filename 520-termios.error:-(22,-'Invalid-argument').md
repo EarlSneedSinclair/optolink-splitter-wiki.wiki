@@ -6,7 +6,7 @@ Solution is to use ttyAMA0 instead of ttyS0. Problem is that ttyAMA0 by default 
 2. add `dtoverlay=disable-bt` to the bottom and save (this way the uart used for bluethooth is free and can be used for serial [at least that's my understanding])
 3. `sudo reboot now`
 
-on my Pi4 w. Debian GNU/Linux 12 (bookworm) i had to do:
+On my Pi4 w. Debian GNU/Linux 12 (bookworm) i had to do:
 
 1. `sudo nano /boot/firmware/config.txt`
 2. add `dtoverlay=pi3-miniuart-bt` in the general section
