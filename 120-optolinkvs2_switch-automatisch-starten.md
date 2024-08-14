@@ -1,3 +1,5 @@
+Achtung: bei virtual environmet see [here](https://github.com/philippoo66/optolink-splitter/wiki/510-error:-externally%E2%80%90managed%E2%80%90environment-%E2%80%90%E2%80%90-venv#if-you-like-to-start-optolink-splitter-as-a-service)
+
 ## optolinkvs2_switch als Service
 
 Erstelle eine Dienstdatei für dein Skript. Öffne dazu eine Terminal-Sitzung und führe den folgenden Befehl aus:
