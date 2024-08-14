@@ -14,3 +14,4 @@ On my Pi4 w. Debian GNU/Linux 12 (bookworm) i had to do:
 
 after that ttyAMA0 was available for my usage. Don't ask me where I got this from (probably googel), but for me it works.
 
+perhaps in some cases you need to use `dtoverlay=miniuart-bt`. fu.. frequent changes of the system....
