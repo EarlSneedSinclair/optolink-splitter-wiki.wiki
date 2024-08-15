@@ -66,7 +66,8 @@ User=pi
 Group=pi
 WorkingDirectory=/home/pi/optolink/
 Environment="PATH=/home/pi/optolink/myvenv/bin"
-ExecStart=/home/pi/optolink/myvenv/bin/python /home/pi/optolink/optolinkvs2_switch.py
+#ExecStart=/home/pi/optolink/myvenv/bin/python /home/pi/optolink/optolinkvs2_switch.py
+ExecStart=/bin/bash -c 'source /home/pi/optolink/myvenv/bin/activate && exec /home/pi/optolink/myvenv/bin/python /home/pi/optolink/optolinkvs2_switch.py'
 Restart=always
 RestartSec=3
 
