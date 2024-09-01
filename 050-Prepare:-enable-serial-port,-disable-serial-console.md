@@ -2,6 +2,8 @@ In order to use the onboard serial port e.g. for the Vitoconnect connetion, on a
 
 At the console type `sudo raspi-config` or in the graphical environment open [menu] -> Preferences -> Raspberry Pi Configuration.
 
+In the console:
+
 ![grafik](https://github.com/user-attachments/assets/6fb4e5be-d8f3-437f-8e5e-9c8d50ac8d06)
 
 ![grafik](https://github.com/user-attachments/assets/fe3f6974-9327-4ab9-81bb-f1caad76e476)
