@@ -18,6 +18,6 @@ In the graphical it looks a little different:
 
 ![grafik](https://github.com/user-attachments/assets/f0896a3a-c219-42fc-8245-fa5fd6aeea20)
 
-After applying changes Raspi will reboot, if it doesn't reboot manually.
+After applying changes Raspi will reboot, if it doesn't -> reboot manually.
 
 
