@@ -154,8 +154,8 @@ poll_items = [
     ("thermal_power", 0x16A0, 4, 1, False),
     ("electrical_power", 0x16A4, 4, 1, False),
     ("cop", 0x1680, 1, 0.1, False)
-
 ]
+
 ```
 Executing the program with this file will create the following device and associated entities in Home Assistant. Subsequently executing the program will update the device, there is no need to delete the device in order to change an entity.
 
