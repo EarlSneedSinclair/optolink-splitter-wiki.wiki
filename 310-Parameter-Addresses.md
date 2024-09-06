@@ -1,4 +1,4 @@
-Finding the correct parameter adresses is the most time consuming task in interfacing with Optolink. There are several repositories that can be accessed, but most are not quite complete and/or somewhat outdated. A fairly complete source is the database of the Vitosoft program, although this database also is not complete and does contain some errors. The database is a Microsft SQL database that can be accessed wiith the Microsoft SQL Server Management Studio. 
+Finding the correct parameter adresses is the most time consuming task in interfacing with Optolink. There are several repositories that can be accessed, but most are not quite complete and/or somewhat outdated. A fairly complete source is the database of the Vitosoft program, although this database also is not complete and does contain some errors. The database is a Microsft SQL database that can be accessed with the Microsoft SQL Server Management Studio. 
 A query to get a list of parameter adresses and associated information for a specific device type is:
 ```
 select dp.Address as Model, 
@@ -24,5 +24,5 @@ group by et.Address, dp.Address,
 ```
 Where XXXXX is the value of ecnDatapointType .Address for your system
 
-Attached is an Excel file with the ecnDatapointType table and the results of the query fora VitoCrossal and a Vitocal300G.
+Attached is an Excel file with the ecnDatapointType table and the results of the query for a VitoCrossal and a Vitocal300G.
 [Viessmann Parameter Adresses.xlsx](https://github.com/user-attachments/files/16908916/Viessmann.Parameter.Adresses.xlsx)
