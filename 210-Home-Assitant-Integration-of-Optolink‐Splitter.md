@@ -4,7 +4,7 @@ Integrating with Home Assistant can be done by defining the sensors and controls
 A more user-friendly way is by MQTT Discovery: describing the entities in the json payload of a homeassistant/domain/id/config message. Main disadvantage of this way is that you get no feedback whatsoever. A faulty json payload will just be ignored. Also manually describing each entity in the payload section of an mqtt client is a sure way of making typos.
 
 A better way is to describe the entities in a file and have a program create the discovery messages from this file. A small Pyhton program that can do this is below:
-```
+```python
 import json
 import re
 import mqtt_util
@@ -12,36 +12,40 @@ import time
 
 
 def Create_Entities():
-    with open("vitocal.json") as js:
-        ha_ent=json.load(js)
+    with open("vitocrossal.json") as js:
+        ha_ent = json.load(js)
         js.close()
     mqtt_util.connect_mqtt()
-    for entity in ha_ent['datapoints']:
-        id=re.sub(r'[^0-9a-zA-Z]+', '_', entity['name']).lower()
-        config={
-            "object_id": ha_ent['dp_prefix']+id,
-            "unique_id": ha_ent['dp_prefix']+id,
-            "device": ha_ent['device']
+    for entity in ha_ent["datapoints"]:
+        id = re.sub(r"[^0-9a-zA-Z]+", "_", entity["name"]).lower()
+        config = {
+            "object_id": ha_ent["dp_prefix"] + id,
+            "unique_id": ha_ent["dp_prefix"] + id,
+            "device": ha_ent["device"],
         }
-        if entity['domain']!="climate":
-            config['state_topic']=ha_ent['base_topic']+id
-        for key,value in entity.items():
-            if key!="domain":
+        if entity["domain"] != "climate":
+            config["state_topic"] = ha_ent["base_topic"] + id
+        for key, value in entity.items():
+            if key != "domain":
                 if key.endswith("_topic"):
-                    config[key]=ha_ent['base_topic']+value
-                else: 
-                    config[key]=value
-#        print(f"homeassistant/{entity['domain']}/{id}/config")
-#        print(json.dumps(config))
+                    config[key] = ha_ent["base_topic"] + value
+                else:
+                    config[key] = value
+        #        print(f"homeassistant/{entity['domain']}/{id}/config")
+        #        print(json.dumps(config))
         mqtt_util.mqtt_client.publish(
             f"homeassistant/{entity['domain']}/{id}/config",
             json.dumps(config),
-            retain=True
+            retain=True,
         )
-        time.sleep(1)     #this is necessary to give HA some time to process the message before the next message arrives
+        time.sleep(
+            1
+        )  # this is necessary to give HA some time to process the message before the next message arrives
+
 
 if __name__ == "__main__":
     Create_Entities()
+
 ``` 
 Drop this program in the source directory of Optolink-Splitter (it uses the mqtt_util.py to send the the discovery messages to the mqtt broker) and create a vitocal.json file with the description of the entities. An example of such a file for a Vitocal 300-G heatpump is:
 ```
