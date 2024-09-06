@@ -1,4 +1,3 @@
-# 310 Parameter Adresses
 Finding the correct parameter adresses is the most time consuming task in interfacing with Optolink. There are several repositories that can be accessed, but most are not quite complete and/or somewhat outdated. A fairly complete source is the database of the Vitosoft program, although this database also is not complete and does contain some errors. The database is a Microsft SQL database that can be accessed wiith the Microsoft SQL Server Management Studio. 
 A query to get a list of parameter adresses and associated information for a specific device type is:
 ```
