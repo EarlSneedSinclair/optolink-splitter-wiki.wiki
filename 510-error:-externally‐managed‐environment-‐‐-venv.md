@@ -58,10 +58,11 @@ then paste the following content (adjust user and folder in case):
 ```
 [Unit]
 Description=Optolink-Splitter Service
-After=network.target
+After=network-online.target
 
 [Service]
 Type=simple
+ExecStartPre=/bin/sleep 30      # Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds
 User=pi
 Group=pi
 WorkingDirectory=/home/pi/optolink/
