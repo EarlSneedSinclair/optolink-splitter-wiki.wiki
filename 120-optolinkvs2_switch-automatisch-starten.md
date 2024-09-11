@@ -11,10 +11,11 @@ Füge den folgenden Inhalt in die Dienstdatei ein (Pfade anpassen und ggf User!)
 ```
 [Unit]
 Description=OptolinkVS2 Switch Service
-After=network.target
+After=network-online.target
 
 [Service]
 Type=simple
+ExecStartPre=/bin/sleep 30      # Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds
 ExecStart=/usr/bin/python3 /home/pi/olswitch/optolinkvs2_switch.py
 WorkingDirectory=/home/pi/olswitch/
 Restart=always
