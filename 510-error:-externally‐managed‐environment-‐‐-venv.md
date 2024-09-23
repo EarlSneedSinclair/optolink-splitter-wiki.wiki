@@ -62,7 +62,7 @@ After=network-online.target
 
 [Service]
 Type=simple
-ExecStartPre=/bin/sleep 30      # Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds
+ExecStartPre=/bin/sleep 30
 User=pi
 Group=pi
 WorkingDirectory=/home/pi/optolink/
@@ -74,7 +74,7 @@ RestartSec=3
 [Install]
 WantedBy=multi-user.target
 ```
- 
+(ExecStartPre=/bin/sleep 30   because Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds. may be ommitted.) 
 
 save the file and afterwards update the deamon 
 
