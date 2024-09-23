@@ -74,7 +74,7 @@ RestartSec=3
 [Install]
 WantedBy=multi-user.target
 ```
-(ExecStartPre=/bin/sleep 30   because Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds. may be ommitted.) 
+(`ExecStartPre=/bin/sleep 30`   because Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds. may be omitted.) 
 
 save the file and afterwards update the deamon 
 
