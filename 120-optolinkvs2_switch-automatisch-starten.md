@@ -28,7 +28,7 @@ User=pi
 [Install]
 WantedBy=multi-user.target
 ```
-(ExecStartPre=/bin/sleep 30      weil Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds. Kann ggf. weggelassen werden.)
+(`ExecStartPre=/bin/sleep 30`      weil Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds. Kann ggf. weggelassen werden.)
 
 Datei speichern!
 
