@@ -89,7 +89,7 @@ may be `read` or short `r`
 
 ### address, length, scale
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#command-1)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#entry-tuple)
 
 ### signed
 
@@ -105,7 +105,7 @@ may be `write` or short `w`
 
 ### address, length
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#command-1)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#entry-tuple)
 
 ### value
 
@@ -123,7 +123,7 @@ may be `writeraw` or short `wraw`
 
 ### address
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#command-1)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#entry-tuple)
 
 ### value
 
