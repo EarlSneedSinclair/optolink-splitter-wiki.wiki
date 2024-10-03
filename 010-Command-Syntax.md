@@ -45,7 +45,7 @@ type: This parameter can be a number (int, float) or a string.
 
   - `'utf8'`: bytes interpreted as utf8 string 
 
-  - `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`: ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#bytebit-filter)
+  - `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`: ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#bytebit-filter)
 
 If ByteBit Filter is used, the item tuple may expand to
 
@@ -89,7 +89,7 @@ may be `read` or short `r`
 
 ### address, length, scale
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#address)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#command-1)
 
 ### signed
 
@@ -105,7 +105,7 @@ may be `write` or short `w`
 
 ### address, length
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#address)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#command-1)
 
 ### value
 
@@ -123,7 +123,7 @@ may be `writeraw` or short `wraw`
 
 ### address
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/Command-Syntax#address)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#command-1)
 
 ### value
 
