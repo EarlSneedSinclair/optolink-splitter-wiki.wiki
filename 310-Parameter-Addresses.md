@@ -56,5 +56,6 @@ group by
 ```
 Where XXXXX is the value of ecnDatapointType .Address for your system
 
-Attached is an Excel file with the ecnDatapointType table and the results of the query for a VitoCrossal, a Vitocal 200-A and a Vitocal300-G.
-[Viessmann Parameter Adresses.xlsx](https://github.com/user-attachments/files/17005795/Viessmann.Parameter.Adresses.xlsx)
+Attached is an Excel file with the ecnDatapointType table and the results of the query for a Vitodens 200 mit HO1B, a VitoCrossal, a Vitocal 200-A and a Vitocal 300-G.
+[Viessmann Parameter Adresses.xlsx](https://github.com/user-attachments/files/17363176/Viessmann.Parameter.Adresses.xlsx)
+
