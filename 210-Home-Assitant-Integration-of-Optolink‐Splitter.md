@@ -370,7 +370,6 @@ poll_items = [
     ("hk2_supply_temperature", 0x0114, 2, 0.1, False),
     ("hk2_supply_target_temperature", 0x1801, 2, 0.1, False),
     ("buffer_temperature", 0x010B, 2, 0.1, False),
-    ("buffer_target_temperature", 0x7202, 2, 0.1, False),
     ("nc_cooling", 0x0492, 1, 1, False),
     ("primary_supply_temperature", 0xB400, 3, 'b:0:1', 0.1, True),
     ("primary_return_temperature", 0xB401, 3, 'b:0:1', 0.1, True),
