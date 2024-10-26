@@ -33,7 +33,7 @@ That should be all. now you can start your optolink splitter by
 
 
 
-almost everything required by the script is now located in the /myvenv folder. If you update/change anything outside your vi that would break the compatibility with the script, the vi is not affected. Everything (python, time, importlib, threading, serial, phao, ...) is used from /myvenv.
+almost everything required by the script is now located in the /myvenv folder. If you update/change anything outside your ve that would break the compatibility with the script, the ve is not affected. Everything (python, time, importlib, threading, serial, phao, ...) is used from /myvenv.
  
 
 ### to exit the virtual environment enter
