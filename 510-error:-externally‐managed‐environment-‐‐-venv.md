@@ -6,7 +6,7 @@ change to your directory /optolink and enter
 
 `python -m venv myvenv`
 
-Python will now create a subfolder /myvenv in your /optolink folder for everything for your virtual environment will be located.
+Python will now create a subfolder /myvenv in your /optolink folder where everything for your virtual environment will be located.
 
  
 
@@ -45,7 +45,7 @@ and your prompt returns to normal (and your optolink-splitter will not work)
 
 ### if you like to start optolink-splitter as a service
 
-you need to reference the vi:
+you need to reference the ve:
  
 
 `sudo nano /etc/systemd/system/optolink-splitter.service`
