@@ -16,8 +16,8 @@ After=network-online.target
 [Service]
 Type=simple
 ExecStartPre=/bin/sleep 30
-ExecStart=/usr/bin/python3 /home/pi/olswitch/optolinkvs2_switch.py
-WorkingDirectory=/home/pi/olswitch/
+ExecStart=/usr/bin/python3 /home/pi/optolink-splitter/optolinkvs2_switch.py
+WorkingDirectory=/home/pi/optolink-splitter/
 Restart=always
 RestartSec=3
 User=pi
