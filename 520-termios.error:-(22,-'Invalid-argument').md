@@ -2,7 +2,7 @@ The error most likely appears with Raspi 3 or 4 when ttyS0 gets opend more than 
 
 Solution is to use ttyAMA0 instead of ttyS0. Problem is that ttyAMA0 by default is bounded to BT, so you need to 'free' it (taken from the thread):
 
-1. `sudo nano /boot/config.txt`
+1. `sudo nano /boot/config.txt` or with later OS's `sudo nano /boot/firmware/config.txt`
 2. add `dtoverlay=disable-bt` to the bottom and save (this way the uart used for bluethooth is free and can be used for serial [at least that's my understanding])
 3. `sudo reboot now`
 
