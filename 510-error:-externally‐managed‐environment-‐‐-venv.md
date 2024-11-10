@@ -2,11 +2,15 @@ if you get the above message when trying to install serial or phao-mqtt, just sw
 
 ### create the virtual environment:
 
-change to your directory /optolink and enter 
+change to your directory /optolink-splitter
+
+`cd optolink-splitter`
+
+and enter 
 
 `python -m venv myvenv`
 
-Python will now create a subfolder /myvenv in your /optolink folder where everything for your virtual environment will be located.
+Python will now create a subfolder /myvenv in your /optolink-splitter folder where everything for your virtual environment will be located.
 
  
 
@@ -29,7 +33,7 @@ etc without getting annoying warnings:
 
 That should be all. now you can start your optolink splitter by
 
-  `python optolinkvs2-splitter.py`
+  `python optolinkvs2_switch.py`
 
 
 
@@ -65,9 +69,9 @@ Type=simple
 ExecStartPre=/bin/sleep 30
 User=pi
 Group=pi
-WorkingDirectory=/home/pi/optolink/
-Environment="PATH=/home/pi/optolink/myvenv/bin"
-ExecStart=/home/pi/optolink/myvenv/bin/python /home/pi/optolink/optolinkvs2_switch.py
+WorkingDirectory=/home/pi/optolink-splitter/
+Environment="PATH=/home/pi/optolink-splitter/myvenv/bin"
+ExecStart=/home/pi/optolink-splitter/myvenv/bin/python /home/pi/optolink-splitter/optolinkvs2_switch.py
 Restart=always
 RestartSec=3
 
