@@ -89,7 +89,7 @@ may be `read` or short `r`
 
 ### address, length, scale, signed
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#entry-tuple)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#address)
 
 
 ## Write Requests (Value)
@@ -102,7 +102,7 @@ may be `write` or short `w`
 
 ### address, length
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#entry-tuple)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#address)
 
 ### value
 
@@ -120,7 +120,7 @@ may be `writeraw` or short `wraw`
 
 ### address
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#entry-tuple)
+same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#address)
 
 ### value
 
@@ -135,7 +135,7 @@ a hex byte string without leading '0x'
 - 01=success
 - 03=ErrMsg, 15=NACK, 20=UnknB0_Err, 41=STX_Err, AA=HandleLost, FD=PlLen_Err, FE=CRC_Err, FF=TimeOut (all hex)
 
-data in case of 03 - ErrMsg:
+data in case of 03 - ErrMsg (as known):
 * 0x01: invalid address
 * 0x04: invalid length
 * 0x21: value out of bounds
@@ -179,7 +179,7 @@ if `mask` is given (else missing or empty string) the mask gets applied (bit-wis
 
 `endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given. 'raw' causes data being returned as hex byte string without leading '0x'.
 
-additional explaination see https://github.com/philippoo66/optolink-splitter/wiki/015-ByteBit-Filter-additional-explanation
+additional explaination see [here](https://github.com/philippoo66/optolink-splitter/wiki/015-ByteBit-Filter-additional-explanation)
 
 ## Examples
 
