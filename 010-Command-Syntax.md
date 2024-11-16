@@ -87,13 +87,10 @@ Since it is already a string, ommit further `'` or `"` (even those will be erase
 
 may be `read` or short `r`
 
-### address, length, scale
+### address, length, scale, signed
 
 same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#entry-tuple)
 
-### signed
-
-`True` and `true` interpreted as True, anything else (also ommited) interpreted as False
 
 ## Write Requests (Value)
 
@@ -109,7 +106,7 @@ same as for polling items, see [here](https://github.com/philippoo66/optolink-sp
 
 ### value
 
-currently only integers as to be written as byte value are supported. So in case of scaled values perform the 'reverse scaling' by yourself. E.g. a setpoint 7.3 csaled by 1/10 has to be written as 73.
+currently only integers (possible as hex with leading 0x also) as to be written as byte value are supported. So in case of scaled values perform the 'reverse scaling' by yourself. E.g. a setpoint 7.3 csaled by 1/10 has to be written as 73.
 
 ## Write Raw Requests (hex byte string)
 
