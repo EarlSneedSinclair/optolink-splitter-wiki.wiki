@@ -182,6 +182,8 @@ if `mask` is given (else missing or empty string) the mask gets applied (bit-wis
 
 `endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given. 'raw' causes data being returned as hex byte string without leading '0x'.
 
+additional explaination see https://github.com/philippoo66/optolink-splitter/wiki/015-ByteBit-Filter-additional-explanation
+
 ## Examples
 
   - read Heissgas temperature of a Vitocal, scaled:
