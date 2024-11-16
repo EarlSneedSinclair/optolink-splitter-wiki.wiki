@@ -181,3 +181,13 @@ a sub-array of the data bytes starting at `startbyte` to `lastbyte` gets picked.
 if `mask` is given (else missing or empty string) the mask gets applied (bit-wise AND junction) to the picked sub-array. mask can be decimal or hex (leading '0x') integer.
 
 `endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given. 'raw' causes data being returned as hex byte string without leading '0x'.
+
+## Examples
+
+  - read Heissgas temperature of a Vitocal:
+    - cmnd = read;0xB40a;3;'b:0:1';0.1
+    - resp = 1;0xB40A;66.4
+
+  - read room target temperature of a Vitodens, scaled with sign:
+    - cmnd = read;0x2500;22;'b:12:13';0.1;False
+    - resp = 1;0x2500;18.0
