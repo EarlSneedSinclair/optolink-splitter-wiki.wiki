@@ -184,7 +184,7 @@ if `mask` is given (else missing or empty string) the mask gets applied (bit-wis
 
 ## Examples
 
-  - read Heissgas temperature of a Vitocal:
+  - read Heissgas temperature of a Vitocal, scaled:
     - cmnd = read;0xB40a;3;'b:0:1';0.1
     - resp = 1;0xB40A;66.4
 
