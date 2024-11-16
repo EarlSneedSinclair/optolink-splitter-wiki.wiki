@@ -191,3 +191,8 @@ if `mask` is given (else missing or empty string) the mask gets applied (bit-wis
   - read room target temperature of a Vitodens, scaled without sign:
     - cmnd = read;0x2500;22;'b:12:13';0.1;False
     - resp = 1;0x2500;18.0
+
+  - read Frostgefahr of a Vitodens, scaled without sign:
+    - cmnd = read;0x2500;22;'b:16:16::raw'
+    - resp = 1;0x2500;00
+
