@@ -348,7 +348,7 @@ If you do not supply a topic, an mqtt topic will be created by replacing all non
 poll_items = [
     # (Name, DpAddr, Len, Scale/Type, Signed)
 
-    # Tabelle für Vitocal 300-G
+    # Tabelle fÃ¼r Vitocal 300-G
     ("error", 0x0491, 1, 1, False),
     ("outside_temperature", 0x0101, 2, 0.1, True),
     ("hk1_mode", 0xB000, 1, 1, False),			# betriebsart bit 4,5,6,7 comfort  bit 1 spar bit 0
@@ -375,14 +375,15 @@ poll_items = [
     ("primary_return_temperature", 0xB401, 3, 'b:0:1', 0.1, True),
     ("secondary_supply_temperature", 0xB402, 3, 'b:0:1', 0.1, True),
     ("secondary_return_temperature", 0xB403, 3, 'b:0:1', 0.1, True),
-    ("liquid_gas_temperature", 0xB404, 3, 0.1, 'b:0:1', True),
-    ("evaporation_temperature", 0xB407, 3, 'b:0:1',0.1, True),
-    ("condensation_temperature", 0xB408, 3, 0.1, 'b:0:1', True),
-    ("suction_gas_temperature", 0xB409, 3, 0.1, 'b:0:1', True),
-    ("hot_gas_temperature", 0xB40A, 3, 0.1, 'b:0:1', True),
-    ("superheating_target", 0xB40B, 3, 0.1, 'b:0:1', True),
-    ("suction_gas_pressure", 0xB410, 3, 0.1, 'b:0:1', True),
-    ("hot_gas_pressure", 0xB411, 3, 0.1, 'b:0:1', True),
+    ("liquid_gas_temperature", 0xB404, 3, 'b:0:1', 0.1, True),
+    ("evaporation_temperature", 0xB407, 3, 'b:0:1', 0.1, True),
+    ("condensation_temperature", 0xB408, 3, 'b:0:1', 0.1, True),
+    ("suction_gas_temperature", 0xB409, 3, 'b:0:1', 0.1, True),
+    ("hot_gas_temperature", 0xB40A, 3, 'b:0:1', 0.1, True),
+    ("superheating_target", 0xB40B, 3, 'b:0:1', 0.1, True),
+    ("superheating", 0xB40D, 3, 'b:0:1', 0.1, True),
+    ("suction_gas_pressure", 0xB410, 3, 'b:0:1', 0.1, True),
+    ("hot_gas_pressure", 0xB411, 3, 'b:0:1', 0.1, True),
     ("primary_pump", 0xB420, 2, 1, False),
     ("secondary_pump", 0xB421, 2, 1, False),
     ("compressor", 0xB423, 2, 1, False),
@@ -396,7 +397,6 @@ poll_items = [
     ("cop", 0x1680, 1, 0.1, False)
 
 ]
-
 
 ```
 Executing the program with this file will create the following device and associated entities in Home Assistant. Subsequently executing the program will update the device, there is no need to delete the device in order to change an entity.
