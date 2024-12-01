@@ -399,10 +399,10 @@ poll_items = [
 ]
 
 ```
-Executing the program with this file will create the following device and associated entities in Home Assistant. Subsequently executing the program will update the device, there is no need to delete the device in order to change an entity.
+Executing the program with this file will create adevice and associated entities in Home Assistant. Subsequently executing the program will update the device, there is no need to delete the device in order to change an entity.
+With these entities a representation of the heatpump can be defined.
 
-<img width="155" alt="image" src="https://github.com/philippoo66/optolink-splitter/assets/57999223/9345019f-0692-42ca-8d50-533e93cabaaa"> 
-![image](https://github.com/user-attachments/assets/75a29899-a710-41d3-be5f-7e231056a06a)
+![image](https://github.com/user-attachments/assets/3a1dc3e1-ede7-4e0b-9ec8-133c15ebd795)
 
 
 For most entities the description is straightforward. The climate entities however are more complex. Also, the way the Vitotronic thermostats are defined cannot be mapped one-on-one to the Home Assistant Climate entity. Most notable is the fact that changing the temperature setting in the climate entity will affect the setting of the then current profile. Temporarily changing the temperature in the Vitotronic way is by selecting either the Party or the Spar (Comfort or Eco in HA terms) preset. Also, the presets and the modes are in the Vitotronic interface accessed in the same byte. As Optolink-Splitter cannot change an individual bit, it is not possible to independently set the mode of operation and select a preset.
