@@ -16,7 +16,7 @@ Das Ganze wird physisch am besten mit einem Raspi realisiert. Der hat sogar 2 UA
 
 ## Schnittstellen
 
-Aktuell sind **MQTT** und Ascii- oder Hex-Strings über **TCP/IP** in der Pipeline. Eingebaut ist auch eine **Polling Liste**, mit der die gelisteten Datenpunkte zyklisch ausgelesen und auch gleich an den MQTT Broker gepostet werden. Nebenbei können diese gepollten Werte auch in eine csv Datei für [Viessdata](https://github.com/philippoo66/ViessData21/wiki/ViessData-2.1) geschrieben werden, dann muss Viessdata nicht die ganze Zeit laufen, und man hat trotzdem die gewohnte Grafik da drin. Sowas kann man sich natürlich auch aus den den MQTT geposteten Daten basteln.
+Aktuell sind **MQTT** und Ascii- oder Hex-Strings über **TCP/IP** in der Pipeline. Eingebaut ist auch eine **Polling Liste**, mit der die gelisteten Datenpunkte zyklisch ausgelesen und auch gleich an den MQTT Broker gepostet werden. Nebenbei können diese gepollten Werte auch in eine csv Datei für [Viessdata](https://github.com/philippoo66/ViessData21) geschrieben werden, dann muss Viessdata nicht die ganze Zeit laufen, und man hat trotzdem die gewohnte Grafik da drin. Sowas kann man sich natürlich auch aus den den MQTT geposteten Daten basteln.
 
 ### Syntax
 
