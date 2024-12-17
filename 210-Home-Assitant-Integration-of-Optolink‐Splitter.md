@@ -21,7 +21,7 @@ def Create_Entities():
         config = {
             "object_id": ha_ent["dp_prefix"] + id,
             "unique_id": ha_ent["dp_prefix"] + id,
-            "device": ha_ent["device"],,
+            "device": ha_ent["device"],
             "availability_topic": ha_ent['base_topic']+"LWT"
         }
         if entity["domain"] != "climate":
