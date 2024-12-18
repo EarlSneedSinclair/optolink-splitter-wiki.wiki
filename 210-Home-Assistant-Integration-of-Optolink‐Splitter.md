@@ -5,6 +5,17 @@ A more user-friendly way is by MQTT Discovery: describing the entities in the js
 
 A better way is to describe the entities in a file and have a program create the discovery messages from this file. A small Pyhton program that can do this is below:
 ```python
+# "mqtt_base_topic": topic that is read from the optolink-splitter
+# "mqtt_publishing_topic": topic in which the sensors will be published in homeassistant
+# "dp_prefix": added to object_id" and "unique_id" in value of sensors config
+#
+# Summary of MQTT publishing in Homeassistant:
+#    Topic: 
+#    homeassistant/sensor/{mqtt_publishing_topic}/config
+#    
+#    Value:
+#    {"object_id": "{dp_prefix}{name}", "unique_id": "{dp_prefix}[name(converted)]", "device": [...] , "availability_topic": "{mqtt_base_topic}/LWT", "state_topic": "{mqtt_base_topic}/[name(converted)]", "name": "[name]", [...]}
+
 import json
 import re
 import mqtt_util
@@ -12,36 +23,43 @@ import time
 
 
 def Create_Entities():
-    with open("vitocrossal.json") as js:
+    with open("vitocal.json") as js:
         ha_ent = json.load(js)
         js.close()
     mqtt_util.connect_mqtt()
+    
+    mqtt_publishing_topic = ha_ent.get("mqtt_publishing_topic", "")
+    
     for entity in ha_ent["datapoints"]:
         id = re.sub(r"[^0-9a-zA-Z]+", "_", entity["name"]).lower()
         config = {
             "object_id": ha_ent["dp_prefix"] + id,
             "unique_id": ha_ent["dp_prefix"] + id,
             "device": ha_ent["device"],
-            "availability_topic": ha_ent['base_topic']+"LWT"
+            "availability_topic": ha_ent['mqtt_base_topic'] + "LWT"
         }
+        
         if entity["domain"] != "climate":
-            config["state_topic"] = ha_ent["base_topic"] + id
+            config["state_topic"] = ha_ent["mqtt_base_topic"] + id
+        
         for key, value in entity.items():
             if key != "domain":
                 if key.endswith("_topic"):
-                    config[key] = ha_ent["base_topic"] + value
+                    config[key] = ha_ent["mqtt_base_topic"] + value
                 else:
                     config[key] = value
-        #        print(f"homeassistant/{entity['domain']}/{id}/config")
-        #        print(json.dumps(config))
+                ## Ausgabe des Topics
+                #print(f"homeassistant/{entity['domain']}/{mqtt_publishing_topic}/{id}/config")
+                #print(json.dumps(config))
+        
+        ## MQTT-Publishing
         mqtt_util.mqtt_client.publish(
-            f"homeassistant/{entity['domain']}/{id}/config",
+            f"homeassistant/{entity['domain']}/{mqtt_publishing_topic}/{id}/config",
             json.dumps(config),
             retain=True,
         )
-        time.sleep(
-            1
-        )  # this is necessary to give HA some time to process the message before the next message arrives
+        
+        time.sleep(3)  # this is necessary to give HA some time to process the message before the next message arrives
 
 
 if __name__ == "__main__":
@@ -51,7 +69,8 @@ if __name__ == "__main__":
 Drop this program in the source directory of Optolink-Splitter (it uses the mqtt_util.py to send the the discovery messages to the mqtt broker) and create a vitocal.json file with the description of the entities. An example of such a file for a Vitocal 300-G heatpump is:
 ```json
 {
-    "base_topic": "vitocal/",
+    "mqtt_base_topic": "vitocal/",
+    "mqtt_publishing_topic": "vitocal",
     "dp_prefix": "vitocal_",
     "device": {
         "identifiers": [
