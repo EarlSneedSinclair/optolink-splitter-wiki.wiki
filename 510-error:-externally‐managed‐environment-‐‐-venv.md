@@ -66,7 +66,6 @@ After=network-online.target
 
 [Service]
 Type=simple
-ExecStartPre=/bin/sleep 30
 User=pi
 Group=pi
 WorkingDirectory=/home/pi/optolink-splitter/
@@ -78,7 +77,7 @@ RestartSec=3
 [Install]
 WantedBy=multi-user.target
 ```
-(`ExecStartPre=/bin/sleep 30`   because Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds. may be omitted.) 
+(if you require an additional delay eg. for waiting for a WiFi connction, try adding `ExecStartPre=/bin/sleep 30` in the Service section.) 
 
 save the file and afterwards update the deamon 
 
