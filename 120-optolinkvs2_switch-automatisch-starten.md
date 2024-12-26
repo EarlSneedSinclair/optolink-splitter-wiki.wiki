@@ -15,7 +15,6 @@ After=network-online.target
 
 [Service]
 Type=simple
-ExecStartPre=/bin/sleep 30
 ExecStart=/usr/bin/python3 /home/pi/optolink-splitter/optolinkvs2_switch.py
 WorkingDirectory=/home/pi/optolink-splitter/
 Restart=always
@@ -28,7 +27,7 @@ User=pi
 [Install]
 WantedBy=multi-user.target
 ```
-(`ExecStartPre=/bin/sleep 30`      weil Network online target does not ensure actual connectivity when using WiFi so wait 30 sconds. Kann ggf. weggelassen werden.)
+(solltest du eine zusätzliche Verzögerung benötigen, bsw. um auf eine WLAN Verbindung zu warten, versuche es mit `ExecStartPre=/bin/sleep 30` in der Service Section.)
 
 Datei speichern!
 
