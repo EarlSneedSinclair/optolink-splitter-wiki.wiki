@@ -13,7 +13,7 @@ _**Always name/rename files to/from (add/remove extension).txt since .py and .js
 ## Vitodens 200-W
 ## Vitodens 300-W
 ### Vitodens 300-W B3HB 19kW of @philippoo66
-device-ID f8: 20CB1FC900000114, f0: 01; VScotHO1_200_01
+device-ID f8: 20CB 1FC9 0000 0114, f0: 01; VScotHO1_200_01
 
 1 heating circuit, domestic hot water storage attached, two additional 1-Wire-Sensors attached (return flow temp, DHW storage top temp)
 
