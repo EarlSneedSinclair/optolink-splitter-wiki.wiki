@@ -10,8 +10,8 @@ _**Always name/rename files to/from (add/remove extension) .txt since .py and .j
 
 
 # Vitodens & Vitocrossal Gas Heaters
-## Vitodens 200-W
-## Vitodens 300-W
+## Vitodens 200
+## Vitodens 300
 ### Vitodens 300-W B3HB 19kW of @philippoo66
 device-ID f8: 20CB 1FC9 0000 0114, f0: 01; VScotHO1_200_01
 
