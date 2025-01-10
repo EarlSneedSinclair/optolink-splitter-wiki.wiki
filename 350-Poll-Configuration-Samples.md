@@ -25,7 +25,7 @@ device-ID f8: 20CB 1FC9 0000 0114, f0: 01; VScotHO1_200_01
 # Vitocaldens Hybrid Heaters 
 
 ### Vitocaldens 222-F A.26 of @floh2307
-device-ID f8: {???}, f0: {???}; CU401B_S
+device-ID f8: 204d 0411 0000 0442, f0: 01; CU401B_S
 
 1 heating circuit for underfloor heating without mixer, eebus attached vitocharge VX3,  Air Well Außeneinheit
 
