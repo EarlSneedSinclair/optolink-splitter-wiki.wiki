@@ -27,7 +27,7 @@ device-ID f8: 20CB 1FC9 0000 0114, f0: 01; VScotHO1_200_01
 ### Vitocaldens 222-F A.26 of @floh2307
 device-ID f8: {???}, f0: {???}; CU401B_S
 
-{??? description}
+{??? description} Air Well Außeneinheit
 
 
 [poll_list.py.txt](https://github.com/user-attachments/files/18378668/poll_list.py.txt)
