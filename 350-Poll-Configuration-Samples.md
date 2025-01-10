@@ -2,7 +2,7 @@
 
 # Here we collect poll configurations in use. Please feel free to add your (tested!) configuration as well!
 
-entities.json files are meant to get used with create_entities.py script for creating the entities in Home Assistant according to the related poll_list.py 
+`entities.json` files are meant to get used with create_entities.py script for creating the entities in Home Assistant according to the related `poll_list.py` 
 
 Always name/rename files to/from .txt since .py and .json are not supported.
 
