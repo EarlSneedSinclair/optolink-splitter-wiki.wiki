@@ -4,14 +4,19 @@
 
 entities.json files are meant to get used with create_entities.py script for creating the entities in Home Assistant according to the related poll_list.py 
 
+Always name/rename files to/from .txt since .py and .json are not supported.
+
 # Vitocal Heatpumps
 
 
 # Vitodens & Vitocrossal Gas Heaters
 ## Vitodens 200-W
 ## Vitodens 300-W
-### Vitodens 300-W B3HB
-of @philippoo66
+### Vitodens 300-W B3HB 19kW of @philippoo66
+1 heating circuit, Domestic hot water storage attached, two additional 1-Wire-Sensors attached (return flow temp, DHW storage top temp)
+
+[poll_list.py.txt](https://github.com/user-attachments/files/18377993/poll_list.py.txt)
+
  
 ## Vitocrossal
 
