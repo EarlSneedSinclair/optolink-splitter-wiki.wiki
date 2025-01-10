@@ -13,7 +13,7 @@ Always name/rename files to/from .txt since .py and .json are not supported.
 ## Vitodens 200-W
 ## Vitodens 300-W
 ### Vitodens 300-W B3HB 19kW of @philippoo66
-1 heating circuit, Domestic hot water storage attached, two additional 1-Wire-Sensors attached (return flow temp, DHW storage top temp)
+1 heating circuit, domestic hot water storage attached, two additional 1-Wire-Sensors attached (return flow temp, DHW storage top temp)
 
 [poll_list.py.txt](https://github.com/user-attachments/files/18377993/poll_list.py.txt)
 
