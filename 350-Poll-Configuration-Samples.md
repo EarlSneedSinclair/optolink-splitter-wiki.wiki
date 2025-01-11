@@ -15,7 +15,7 @@ _**Always name/rename files to/from (add/remove extension) .txt since .py and .j
 ### Vitodens 300-W B3HB 19kW of @philippoo66
 device-ID f8: 20CB 1FC9 0000 0114, f0: 01; VScotHO1_200_01
 
-1 heating circuit, domestic hot water storage attached, two additional 1-Wire-Sensors attached (return flow temp, DHW storage top temp)
+1 heating circuit, domestic hot water storage attached, two additional 1-Wire-Sensors (return flow temp, DHW storage top temp)
 
 [poll_list.py.txt](https://github.com/user-attachments/files/18377993/poll_list.py.txt)
 
