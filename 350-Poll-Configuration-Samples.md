@@ -16,7 +16,7 @@ Vitotronic 200 WO1C (CU401B_G)
 ### Vitocal 300-G BWC 301.C16 of @FransOv
 device-ID: 0x00F8;204B01460000050F
 
-3 120 meter vertical ground collectors
+3x 120 meter vertical ground collectors
 
 2 Heating circuits: HK1 House: Radiators only, HK2 Office: Underfloor heating, Domestic hot water supplied by separate air-source heatpump.
 
