@@ -7,7 +7,7 @@
 _**Always name/rename files to/from (add/remove extension) .txt since .py and .json are not supported.**_
 
 # Vitocal Heatpumps
-## Vitocal 300G BWC 301.C16 
+## Vitocal 300G BWC 301.C16 of @FransOv
 Vitotronic 200 WO1C (CU401B_G)
 
 device-ID: 0x00F8;204B01460000050F
