@@ -7,9 +7,13 @@
 _**Always name/rename files to/from (add/remove extension) .txt since .py and .json are not supported.**_
 
 # Vitocal Heatpumps
-## Vitocal 300G BWC 301.C16 of @FransOv
-Vitotronic 200 WO1C (CU401B_G)
-
+## Vitocal Monobloc Air-source heatpumps
+Vitotronic 200 WO1C (CU401B_A)
+## Vitocal Split Air-source heatpumps
+Vitotronic 200 WO1C (CU401B_S)
+## Vitocal Ground-source heatpumps
+Vitotronic 200 WO1C (CU401B_G) 
+### Vitocal 300-G BWC 301.C16 of @FransOv
 device-ID: 0x00F8;204B01460000050F
 
 3 120 meter vertical ground collectors
