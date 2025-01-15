@@ -18,7 +18,11 @@ device-ID: 0x00F8;204B01460000050F
 
 3x 120 meter vertical ground collectors
 
-2 Heating circuits: HK1 House: Radiators only, HK2 Office: Underfloor heating, Domestic hot water supplied by separate air-source heatpump.
+2 Heating circuits: HK1 House: Radiators only, HK2 Office: Underfloor heating
+
+Natural Cooling: NC-Box
+
+Domestic hot water supplied by separate air-source heatpump
 
 [poll_list.py.txt](https://github.com/user-attachments/files/18425009/poll_list.py.txt)
 
