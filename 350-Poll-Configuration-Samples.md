@@ -26,6 +26,8 @@ Domestic hot water supplied by separate air-source heatpump
 
 [poll_list.py.txt](https://github.com/user-attachments/files/18425009/poll_list.py.txt)
 
+[entities.json.txt](https://github.com/user-attachments/files/18428692/entities.json.txt)
+
 # Vitodens & Vitocrossal Gas Heaters
 ## Vitodens 200
 ## Vitodens 300
