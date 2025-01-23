@@ -56,8 +56,15 @@ If ByteBit Filter is used, the item tuple may expand to
 
 type: bool
 
-defines if numerical data will get converted signed or unsigned. `True` and `true` interpreted as True, anything else interpreted as False
+defines if numerical data will get converted signed or unsigned. `True` and `true` interpreted as True, anything else interpreted as False (default if ommited)
 
+### poll_cycle
+
+type: int
+
+up from version 1.2.0.0 there is an optional entry to allow the item only getting polled ever x-th poll cycle:
+
+`([poll_cycle,] <name>, <address>, <length> [, <scale/type> [, <signed>]])`
 
 ## Examples
 
@@ -70,6 +77,8 @@ defines if numerical data will get converted signed or unsigned. `True` and `tru
 
     ("DeviceIdent", 0xf8, 8),
     ("DeviceIdent", 248, 8),
+
+    (50, "cop", 0x1680, 1, 0.1),
 
 # Command Syntax for Requests via MQTT and TCP/IP
 
