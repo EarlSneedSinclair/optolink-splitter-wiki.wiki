@@ -1,3 +1,15 @@
+### Version 1.2.0.0
+- poll_list now possible as poll_list.py file:
+  - if poll_list.py exists in working dir, poll list items are taken from there, else from settings_ini
+  - c_polllist introduced for that
+- option PollCycle implemented for polling an item only every x-th time
+  - if first list item of poll item is int, it is taken as PollCycle
+- olbreath time made configurable (olbreath in settings_ini)
+- c_logging introduced for vitolog
+
+23.01.2025
+
+
 ### Version 1.1.0.1
 - buffered csv writing implemented
   - cmd 'FlushCsv' (TCP) for immediate writing
