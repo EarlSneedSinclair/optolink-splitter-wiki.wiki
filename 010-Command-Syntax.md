@@ -115,7 +115,7 @@ same as for polling items, see [here](https://github.com/philippoo66/optolink-sp
 
 ### value
 
-currently only integers (possible as hex with leading 0x also) as to be written as byte value are supported. So in case of scaled values perform the 'reverse scaling' by yourself. E.g. a setpoint 7.3 csaled by 1/10 has to be written as 73.
+currently only integers (possible as hex with leading 0x also) as to be written as byte value are supported. So in case of scaled values perform the 'reverse scaling' by yourself. E.g. a setpoint 7.3 scaled by 1/10 has to be written as 73.
 
 ## Write Raw Requests (hex byte string)
 
