@@ -8,6 +8,6 @@ I did it this way:
 
 - then uncomment the 1-wire lines in settings_ini and adopt the serial numbers. 
 
-You may also use 'addresses' >ffff since address is an int and 1-wire does not use the VS2 protocol.
+Serial numbers can be found in /sys/bus/w1/devices . You may also use 'addresses' >ffff since address is an int and 1-wire does not use the VS2 protocol.
 
 You may also use a 2-wire connetion (1-wire + gnd), see https://www.kompf.de/weather/pionewiremini.html
