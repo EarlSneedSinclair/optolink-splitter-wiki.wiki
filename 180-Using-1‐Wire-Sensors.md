@@ -10,6 +10,6 @@ I did it this way:
 
 Serial numbers can be found in /sys/bus/w1/devices . You may also use 'addresses' >ffff since address is an int and 1-wire does not use the VS2 protocol.
 
-You may also use a 2-wire connection (1-wire + gnd), see https://www.kompf.de/weather/pionewiremini.html
+You may also use 2-wire connection (1-wire + gnd), see https://www.kompf.de/weather/pionewiremini.html
 
 Be aware of that reading 1-w sensors takes much longer than reading an Optolink datapoint.
