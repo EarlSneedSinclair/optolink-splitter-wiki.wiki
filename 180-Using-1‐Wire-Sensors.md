@@ -1,0 +1,11 @@
+I did it this way:
+
+![grafik](https://github.com/user-attachments/assets/a03c4f3f-2e95-47cc-9cd6-10740779e4e1)
+
+additionally required: in /boot/config.txt add the line
+
+`dtoverlay=w1-gpio,gpiopin=4 `
+
+then uncomment the 1-wire lines in settings_ini. You may also use 'addresses' >ffff since address is an int and 1-wire does not use the VS2 protocol.
+
+You may also use a 2-wire connetion, see https://www.kompf.de/weather/pionewiremini.html
