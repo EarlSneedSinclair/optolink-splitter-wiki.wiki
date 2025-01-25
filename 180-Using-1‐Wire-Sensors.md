@@ -6,7 +6,7 @@ I did it this way:
 ```
 dtoverlay=w1-gpio,gpiopin=4
 ```
-- then uncomment the 1-wire lines in settings_ini and 
+- then uncomment the 1-wire lines in settings_ini (2 sections!) and 
 - adopt the serial numbers. 
 
 Serial numbers can be found in /sys/bus/w1/devices/ . You may also use 'addresses' >ffff since address is an int and 1-wire does not use the VS2 protocol.
