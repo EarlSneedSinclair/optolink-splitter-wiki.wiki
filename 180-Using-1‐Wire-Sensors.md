@@ -8,4 +8,4 @@ additionally required: in /boot/config.txt add the line
 
 then uncomment the 1-wire lines in settings_ini. You may also use 'addresses' >ffff since address is an int and 1-wire does not use the VS2 protocol.
 
-You may also use a 2-wire connetion, see https://www.kompf.de/weather/pionewiremini.html
+You may also use a 2-wire connetion (1-wire + gnd), see https://www.kompf.de/weather/pionewiremini.html
