@@ -8,6 +8,8 @@ additionally required:
 ```
 dtoverlay=w1-gpio,gpiopin=4
 ```
+and reboot.
+
 - then uncomment the 1-wire lines in settings_ini (2 sections!) and 
 - adopt the serial numbers. 
 
