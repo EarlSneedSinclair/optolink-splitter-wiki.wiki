@@ -27,5 +27,4 @@ Where XXXXX is the value of ecnDatapointType .Address for your system
 
 Attached is an Excel file with the ecnDatapointType table and the results of the query for a selection of systems.
 
-
-[Viessmann.Parameter.Adresses.xlsx](https://github.com/user-attachments/files/18004613/Viessmann.Parameter.Adresses.xlsx)
+[Viessmann.Parameter.Adresses.xlsx](https://github.com/user-attachments/files/18546119/Viessmann.Parameter.Adresses.xlsx)
