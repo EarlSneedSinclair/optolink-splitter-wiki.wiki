@@ -7,8 +7,7 @@ A better approach is to describe the entities in a file and use a program to gen
 
 This program can be executed in the source directory of Optolink-Splitter (it uses `mqtt_util.py` to send the discovery messages to the MQTT broker). It requires the file [`homeassistant_entities.json`](https://github.com/philippoo66/optolink-splitter/blob/main/homeassistant_entities.json), which contains the description of the entities. The included file is an example for a Vitocal 300-G heat pump. More examples can be found at [350 Poll Configuration Samples](https://github.com/philippoo66/optolink-splitter/wiki/350-Poll-Configuration-Samples).
 
-Executing the program with this file will create adevice and associated entities in Home Assistant. Subsequently executing the program will update the device, there is no need to delete the device in order to change an entity.
-With these entities a representation of the heatpump can be defined (example below).
+Executing the program with this file will create a device and associated entities in Home Assistant. Subsequently executing the program will update the device, there is no need to delete the device in order to change an entity. With these entities, a representation of the heat pump can be defined (see example below).
 
 ![image](https://github.com/user-attachments/assets/3a1dc3e1-ede7-4e0b-9ec8-133c15ebd795)
 
