@@ -1,4 +1,4 @@
-I did it this way:
+I did it this way (2 wires + gnd):
 
 ![grafik](https://github.com/user-attachments/assets/a03c4f3f-2e95-47cc-9cd6-10740779e4e1)
 
@@ -8,9 +8,9 @@ additionally required:
 ```
 dtoverlay=w1-gpio,gpiopin=4
 ```
-and reboot.
+and reboot. then 
 
-- then uncomment the 1-wire lines in settings_ini (2 sections!) and 
+- uncomment the 1-wire lines in settings_ini (2 sections!) and 
 - adopt the serial numbers. 
 
 Serial numbers can be found in /sys/bus/w1/devices/ 
