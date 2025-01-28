@@ -1,6 +1,7 @@
 I did it this way (2 wires + gnd):
 
 ![grafik](https://github.com/user-attachments/assets/a03c4f3f-2e95-47cc-9cd6-10740779e4e1)
+[(source)](https://www.kompf.de/weather/pionewiremini.html)
 
 additionally required: 
 
