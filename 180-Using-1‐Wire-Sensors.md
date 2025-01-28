@@ -11,9 +11,9 @@ dtoverlay=w1-gpio,gpiopin=4
 and reboot. then 
 
 - uncomment the 1-wire lines in settings_ini (2 sections!) and 
-- adopt the serial numbers. 
+- adopt the serial number/s. 
 
-Serial numbers can be found in /sys/bus/w1/devices/ 
+Serial number/s can be found in /sys/bus/w1/devices/ 
 
 Addresses can get choosen freely since it is only used as 'binding' for integration and identification in the poll mechanism. Do _not_ use Optolink addresses in use with the polling items. You may also use 'addresses' >FFFF since address is an int and 1-wire does not use the VS2 protocol. 
 
