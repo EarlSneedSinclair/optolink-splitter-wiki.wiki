@@ -28,6 +28,17 @@ Domestic hot water supplied by separate air-source heatpump
 
 [entities.json.txt](https://github.com/user-attachments/files/18428692/entities.json.txt)
 
+
+# Vitocaldens Hybrid Heaters 
+
+### Vitocaldens 222-F A.26 of @floh2307
+device-ID f8: 204d 0411 0000 0442, f0: 01; CU401B_S
+
+1 heating circuit for underfloor heating without mixer, eebus attached vitocharge VX3,  Air Well Außeneinheit
+
+
+[poll_list.py.txt](https://github.com/user-attachments/files/18378668/poll_list.py.txt)
+
 # Vitodens & Vitocrossal Gas Heaters
 ## Vitodens 200
 ## Vitodens 300
@@ -40,13 +51,3 @@ device-ID f8: 20CB 1FC9 0000 0114, f0: 01; VScotHO1_200_01
 
  
 ## Vitocrossal
-
-# Vitocaldens Hybrid Heaters 
-
-### Vitocaldens 222-F A.26 of @floh2307
-device-ID f8: 204d 0411 0000 0442, f0: 01; CU401B_S
-
-1 heating circuit for underfloor heating without mixer, eebus attached vitocharge VX3,  Air Well Außeneinheit
-
-
-[poll_list.py.txt](https://github.com/user-attachments/files/18378668/poll_list.py.txt)
