@@ -13,10 +13,12 @@ Vitotronic 200 WO1C (CU401B_A)
 ### Vitocal 200-A AWO-E-AC 201.A16 @lellem
 device-ID: 0x00F8;204d01410000050a -> WO1C-Rev.C
 
-1 Heating circuit (HK2) & domastic hot water
-Hybrid buffer cylinder 300L dhw & 100L heating + heating water mixer 
-160m² living space with underfloor & wall heating, partially insulated (no exterior insulation), 60cm sandstone masonry
-
+- 1 Heating circuit (HK2) & domastic hot water
+- Hybrid buffer cylinder 300L dhw & 100L heating + heating water mixer 
+- outside temperature controlled
+- 160m² living space with underfloor & wall heating, partially insulated (no exterior insulation), 60cm sandstone masonry
+- single room temperature controlled with controme
+ 
 [lellem_poll_list.py.txt](https://github.com/user-attachments/files/18631810/lellem_poll_list.py.txt)
 
 Description for home assistent integration coming soon, _still testing_
