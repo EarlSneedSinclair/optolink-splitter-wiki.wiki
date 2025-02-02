@@ -9,8 +9,21 @@ _**Always name/rename files to/from (add/remove extension) .txt since .py and .j
 # Vitocal Heatpumps
 ## Vitocal Monobloc Air-source heatpumps (Vitocal xxx-A)
 Vitotronic 200 WO1C (CU401B_A)
+
+### Vitocal 200-A AWO-E-AC 201.A16 @lellem
+device-ID: 0x00F8;204d01410000050a -> WO1C-Rev.C
+
+1 Heating circuit (HK2) & domastic hot water
+Hybrid buffer cylinder 300L dhw & 100L heating + heating water mixer 
+160m² living space with underfloor & wall heating, partially insulated (no exterior insulation), 60cm sandstone masonry
+
+[lellem_poll_list.py.txt](https://github.com/user-attachments/files/18631810/lellem_poll_list.py.txt)
+
+Description for home assistent integration coming soon, _still testing_
+
 ## Vitocal Split Air-source heatpumps (Vitocal xxx-S)
 Vitotronic 200 WO1C (CU401B_S)
+
 ## Vitocal Ground-source heatpumps (Vitocal xxx-G)
 Vitotronic 200 WO1C (CU401B_G) 
 ### Vitocal 300-G BWC 301.C16 of @FransOv
