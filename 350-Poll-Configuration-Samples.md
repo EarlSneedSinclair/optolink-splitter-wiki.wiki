@@ -42,7 +42,7 @@ Domestic hot water supplied by separate air-source heatpump
 
 With the items in the polling list a Lovelace Picture elements card can be populated. Note that the NC-Box is attached in a non-standard way - between heatpump and buffer - and will not function without an extra relay for the circulation pumps of the heating circuits.
 
-<a href="url"><img src="https://github.com/user-attachments/assets/b84113b0-c318-4649-b943-b5ce693de074" align="bottom" height="400" ></a>
+<a href="url"><img src="https://github.com/user-attachments/assets/b84113b0-c318-4649-b943-b5ce693de074" align="bottom" height="400" ></a>(https://github.com/user-attachments/assets/b84113b0-c318-4649-b943-b5ce693de074)
 
 
 [poll_list.py.txt](https://github.com/user-attachments/files/18425009/poll_list.py.txt)
