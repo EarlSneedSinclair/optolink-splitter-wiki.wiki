@@ -45,7 +45,7 @@ With the items in the polling list a Lovelace Picture elements card can be popul
 
 On GitHub, you can use HTML directly instead of Markdown:
 
-<a href="url"><img src="https://github.com/user-attachments/assets/29bcc94b-ab1a-4607-a798-530d399b11d7" width="500"></a>
+<a href="url"><img src="https://github.com/user-attachments/assets/29bcc94b-ab1a-4607-a798-530d399b11d7" width="300"></a>
 
 
 [poll_list.py.txt](https://github.com/user-attachments/files/18425009/poll_list.py.txt)
