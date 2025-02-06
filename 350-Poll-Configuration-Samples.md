@@ -40,6 +40,11 @@ Natural Cooling: NC-Box
 
 Domestic hot water supplied by separate air-source heatpump
 
+With those items a Lovelace Picture elements card can be populated:
+
+<a href="url"><img src="https://github.com/user-attachments/assets/b84113b0-c318-4649-b943-b5ce693de074" align="bottom" height="400" ></a>
+
+
 [poll_list.py.txt](https://github.com/user-attachments/files/18425009/poll_list.py.txt)
 
 [entities.json.txt](https://github.com/user-attachments/files/18428692/entities.json.txt)
