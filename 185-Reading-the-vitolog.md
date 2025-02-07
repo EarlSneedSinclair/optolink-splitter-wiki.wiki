@@ -3,9 +3,9 @@ If you enabled the vitolog in settings_ini you might probably wonder what the ru
 Here it comes:
 
 ![grafik](https://github.com/user-attachments/assets/1c04c756-0628-4ca8-89d5-b28ec6061c35)
-![grafik](https://github.com/user-attachments/assets/e2535785-0be7-41ad-b3f1-5ef19631635a)
+![grafik](https://github.com/user-attachments/assets/ab47a4a3-7234-4f56-a1ba-f122a5aaac88)
 
-[Reading vitolog.pdf](https://github.com/user-attachments/files/18707262/Reading.vitolog.pdf)
+[Reading vitolog.pdf](https://github.com/user-attachments/files/18712920/Reading.vitolog.pdf)
 
 https://github.com/sarnau/InsideViessmannVitosoft/blob/main/VitosoftCommunication.md
 
