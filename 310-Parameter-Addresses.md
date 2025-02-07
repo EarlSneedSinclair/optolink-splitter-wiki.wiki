@@ -17,7 +17,7 @@ join ecnEventType et on et.id=dpe.EventTypeId
 left outer join ecnEventTypeEventValueTypeLink etvl on etvl.EventTypeId=et.Id
 left outer join ecnEventValueType ev on etvl.EventValueId=ev.Id
 left outer join [vsmEventTypeExtension] ete on ete.EventTypeId=et.Id
-where dp.Address='CU401B_G'
+where dp.Address='XXXXX'
 group by et.Address, dp.Address,
  substring(et.address,charindex('~',et.address)+1,6),
  et.Conversion, case et.Type when 1 then 'R' when 2 then 'R'when 3 then'R/W' else '' end,
