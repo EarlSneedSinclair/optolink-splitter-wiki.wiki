@@ -19,8 +19,7 @@ device-ID: 0x00F8;204d01410000050a -> WO1C-Rev.C
 - 160m² living space with underfloor & wall heating, partially insulated (no exterior insulation), 60cm sandstone masonry
 - single room temperature controlled with controme
  
-
-[lellem_poll_list.py.txt](https://github.com/user-attachments/files/18631955/lellem_poll_list.py.txt)
+[poll_list.py.txt](https://github.com/user-attachments/files/18707838/poll_list.py.txt)
 
 Description for home assistent integration coming soon, _still testing_
 
