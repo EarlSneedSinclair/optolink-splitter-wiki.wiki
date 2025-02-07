@@ -8,7 +8,8 @@ et.Conversion,
 case et.Type when 1 then 'R' when 2 then 'R'when 3 then'R/W' else '' end ReadWrite,
 ete.ByteLength, et.DefaultValue, 
 ev.Unit, ev.Stepping, ev.DataType, ev.ValuePrecision, ev.LowerBorder, ev.UpperBorder, 
-string_AGG(ev.EnumAddressValue,',') as 'Values', string_AGG(ev.Description,',') as Descriptions
+STRING_AGG(ev.EnumAddressValue,',') WITHIN GROUP (ORDER BY ev.EnumAddressValue ASC) as 'Values', 
+STRING_AGG(ev.Description,',') WITHIN GROUP (ORDER BY ev.EnumAddressValue ASC) as 'Descriptions'
 from ecnDeviceTypeDataPointTypeLink dev 
 join ecnDatapointType dp on dev.DataPointTypeId=dp.Id 
 join ecnDataPointTypeEventTypeLink dpe on dp.Id=dpe.DataPointTypeId
@@ -16,7 +17,7 @@ join ecnEventType et on et.id=dpe.EventTypeId
 left outer join ecnEventTypeEventValueTypeLink etvl on etvl.EventTypeId=et.Id
 left outer join ecnEventValueType ev on etvl.EventValueId=ev.Id
 left outer join [vsmEventTypeExtension] ete on ete.EventTypeId=et.Id
-where dp.Address='XXXXXX'
+where dp.Address='CU401B_G'
 group by et.Address, dp.Address,
  substring(et.address,charindex('~',et.address)+1,6),
  et.Conversion, case et.Type when 1 then 'R' when 2 then 'R'when 3 then'R/W' else '' end,
@@ -27,7 +28,8 @@ Where XXXXX is the value of ecnDatapointType .Address for your system
 
 Attached is an Excel file with the ecnDatapointType table and the results of the query for a selection of systems.
 
-[Viessmann.Parameter.Adresses.xlsx](https://github.com/user-attachments/files/18600707/Viessmann.Parameter.Adresses.xlsx)
+[Viessmann.Parameter.Adresses.xlsx](https://github.com/user-attachments/files/18704533/Viessmann.Parameter.Adresses.xlsx)
+
 
 
 Find samples of polling lists here: https://github.com/philippoo66/optolink-splitter/wiki/350-Poll-Configuration-Samples
