@@ -26,6 +26,17 @@ Description for home assistent integration coming soon, _still testing_
 ## Vitocal Split Air-source heatpumps (Vitocal xxx-S)
 Vitotronic 200 WO1C (CU401B_S)
 
+### Vitocal 222-S AWBT-E-AC 221.C16 mit Vitovent 200-W H22S A300 @ChrisOertel
+device-ID: 204d01430000050c
+
+1 heating circuit, domestic hot water storage attached
+
+Connect via MQTT with ioBroker
+
+[poll_list.py.txt](https://github.com/user-attachments/files/18719600/poll_list.py.txt)
+
+The polling list contains a test area with data points that provide values, but for which I am still looking for the correct value to read, or for which I have not yet found a correspondence on the device.
+
 ## Vitocal Ground-source heatpumps (Vitocal xxx-G)
 Vitotronic 200 WO1C (CU401B_G) 
 ### Vitocal 300-G BWC 301.C16 of @FransOv
