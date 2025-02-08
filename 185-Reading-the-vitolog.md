@@ -2,10 +2,10 @@ If you enabled the vitolog in settings_ini you might probably wonder what the ru
 
 Here it comes:
 
-![grafik](https://github.com/user-attachments/assets/1c04c756-0628-4ca8-89d5-b28ec6061c35)
-![grafik](https://github.com/user-attachments/assets/ab47a4a3-7234-4f56-a1ba-f122a5aaac88)
+![grafik](https://github.com/user-attachments/assets/2360e16a-1c03-4e72-8d4f-752ecc5130e5)
+![grafik](https://github.com/user-attachments/assets/1371225c-9ba4-455b-977e-12903837a3f4)
 
-[Reading vitolog.pdf](https://github.com/user-attachments/files/18712920/Reading.vitolog.pdf)
+[Reading vitolog.pdf](https://github.com/user-attachments/files/18722351/Reading.vitolog.pdf)
 
 https://github.com/sarnau/InsideViessmannVitosoft/blob/main/VitosoftCommunication.md
 
