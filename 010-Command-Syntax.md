@@ -130,9 +130,7 @@ Only **integers** are currently supported.
 Used for writing **complex data points**.  
 
 **Format:**  
-```
-<command>; <address>; <value>
-```
+`<command>; <address>; <value>`
 
 ### Command  
 
