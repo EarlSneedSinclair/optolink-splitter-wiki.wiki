@@ -1,19 +1,31 @@
-# 📌 Wiki Navigation
+# Wiki Navigation  
 
-[🏠 Home](Home) 
-## Command Syntax
-* [Command Syntax](010-Command-Syntax)
-* [ByteBit Filter](015-ByteBit-Filter-additional-explanation)
-## Installaton
-### Environment
-* [Serial Port Configuration](050-Prepare:-enable-serial-port,-disable-serial-console)
-* [Direct SMB/Windows Files Access (SMB)](110-Access-csv's-etc-directly-within-Windows-environment)
+* [:house: Home](Home)  
 
+## Optolink-Splitter Usage  
+* :computer: [Command Syntax](010-Command-Syntax)  
+* :1234: [ByteBit Filter](015-ByteBit-Filter-additional-explanation)  
 
+## Installation & Configuration  
+### Environment  
+* :electric_plug: [Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
+* :desktop_computer: [USB Devices: Fixed Naming](130-Fixed-Naming-of-USB-tty-devices-%E2%80%90-udev-rule)  
+* :file_folder: [Direct SMB/Windows Files Access (SMB)](110-Access-csv's-etc-directly-within-Windows-environment)  
 
+### Datapoints  
+* :scroll: [Example Configurations / Poll Lists](350-Poll-Configuration-Samples)  
+* :pushpin: [Known Parameter Addresses](310-Parameter-Addresses)  
 
-[⚙️ Installation](Installation)  
-[🔧 Konfiguration](Konfiguration)  
-[💡 Troubleshooting](Troubleshooting)  
-[📜 Changelog](Changelog)  
-[📚 API-Dokumentation](API-Dokumentation)
+### Extended Capabilities  
+* :thermometer: [1-Wire Sensors (e.g. Temperature)](180-Using-1%E2%80%90Wire-Sensors)  
+* :bar_chart: [Vitolog Reading](185-Reading-the-vitolog)  
+
+## Smart Home Integration  
+* :house: [Home Assistant](210-Home-Assistant-Integration-of-Optolink%E2%80%90Splitter)  
+
+## Known Issues  
+* :warning: [error: externally‐managed‐environment](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/510-error:-externally%E2%80%90managed%E2%80%90environment-%E2%80%90%E2%80%90-venv)  
+* :x: [termios.error: (22, 'Invalid argument')](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/520-termios.error:-(22,-'Invalid-argument'))  
+
+## Version Log  
+* :label: [Version Log](990-Version-Log)  
