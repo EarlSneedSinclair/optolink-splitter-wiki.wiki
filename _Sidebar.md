@@ -7,6 +7,10 @@
 * :1234: [ByteBit Filter](015-ByteBit-Filter-additional-explanation)  
 
 ## Installation & Configuration  
+### Installation
+* (:hammer_and_wrench: Installation)
+* (:robot: Configure Service / Automated Startup)[120-optolinkvs2_switch-automatisch-starten]
+
 ### Environment  
 * :electric_plug: [Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
 * :desktop_computer: [USB Devices: Fixed Naming](130-Fixed-Naming-of-USB-tty-devices-%E2%80%90-udev-rule)  
