@@ -29,9 +29,9 @@ Find the **ID** of the device in the format `Vendor:Product`.
 
 ### 3️⃣ Get Detailed Device Information  
 Use the following command to get full details:  
-```bash
+`
 lsusb -v -d <'ID'>
-```
+`
 *(Replace `<ID>` with the actual Vendor:Product ID.)*  
 ![Detailed USB Info](https://github.com/user-attachments/assets/b80d5a6c-3a8c-4da1-82fd-f27cff265f60)
 
@@ -76,9 +76,9 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 ### 3️⃣ Verify the Fixed Name  
 
 Run the following command to check if your custom name appears:  
-```bash
+`
 ls /dev/tty*
-```
+`
 *(Replace `ttyMyPort` with the name you defined in the udev rule.)*  
 
 ![Custom Named Device](https://github.com/user-attachments/assets/cfc6b526-7982-46cc-94ee-1e751ff198e6)  
@@ -89,11 +89,10 @@ ls /dev/tty*
 ## Using the Fixed Port Name  
 
 Now you can reference the device using the **fixed name**, e.g., in `settings.ini`:  
-```
+`
 /dev/ttyMyPort
-```
+`
 
 This ensures that your device is always assigned the correct port name, preventing issues on reboot.
 
----
 
