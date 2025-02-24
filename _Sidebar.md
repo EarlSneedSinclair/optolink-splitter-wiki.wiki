@@ -8,9 +8,9 @@
 
 ## Installation & Configuration  
 ### Installation
-* :electric_plug: [Preperation: Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
-* :hammer_and_wrench: [Installation]()
-* :robot: [Configure Service / Automated Startup](120-optolinkvs2_switch-automatisch-starten)
+1. :electric_plug: [Preperation: Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
+2. :hammer_and_wrench: [Installation]()
+3. :robot: [Optional: Configure Service / Automated Startup](120-optolinkvs2_switch-automatisch-starten)
 
 ### Environment  
 
