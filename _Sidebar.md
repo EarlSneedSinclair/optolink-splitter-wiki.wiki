@@ -1,4 +1,4 @@
-# :pin: Navigation  
+# :pushpin: Navigation  
 
 * [:house: Home](Home)  
 
