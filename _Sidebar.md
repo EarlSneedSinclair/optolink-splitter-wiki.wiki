@@ -2,10 +2,6 @@
 
 * [:house: Home](Home)  
 
-## Optolink-Splitter Usage  
-* :computer: [Command Syntax](010-Command-Syntax)  
-* :1234: [ByteBit Filter](015-ByteBit-Filter-additional-explanation)  
-
 ## Installation & Configuration  
 ### Installation
 **Preperation**
@@ -26,6 +22,10 @@
 ### Extended Capabilities  
 * :thermometer: [1-Wire Sensors (e.g. Temperature)](180-Using-1%E2%80%90Wire-Sensors)  
 * :bar_chart: [Vitolog Reading](185-Reading-the-vitolog)  
+
+## Optolink-Splitter Usage  
+* :computer: [Command Syntax](010-Command-Syntax)  
+* :1234: [ByteBit Filter](015-ByteBit-Filter-additional-explanation)
 
 ## Smart Home Integration  
 * :house: [Home Assistant](210-Home-Assistant-Integration-of-Optolink%E2%80%90Splitter)  
