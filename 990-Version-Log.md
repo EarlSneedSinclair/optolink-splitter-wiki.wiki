@@ -1,6 +1,5 @@
 # Version Log  
 
----
 
 ## **Version 1.2.0.0** *(23.01.2025)*  
 - `poll_list` now possible as **poll_list.py** file:  
