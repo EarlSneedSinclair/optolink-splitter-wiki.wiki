@@ -1,39 +1,43 @@
-### Version 1.2.0.0
-- poll_list now possible as poll_list.py file:
-  - if poll_list.py exists in working dir, poll list items are taken from there, else from settings_ini
-  - c_polllist introduced for that
-- option PollCycle implemented for polling an item only every x-th time
-  - if first list item of poll item is int, it is taken as PollCycle
-- olbreath time made configurable (olbreath in settings_ini)
-- c_logging introduced for vitolog
+# Version Log  
 
-23.01.2025
+---
 
+## **Version 1.2.0.0** *(23.01.2025)*  
+- `poll_list` now possible as **poll_list.py** file:  
+  - If `poll_list.py` exists in the working directory, poll list items are taken from there, otherwise from `settings_ini`.  
+  - `c_polllist` introduced for handling this.  
+- **PollCycle** option implemented to poll an item only every *x-th* cycle:  
+  - If the first list item of a poll item is an `int`, it is used as `PollCycle`.  
+- `olbreath` time is now **configurable** (`olbreath` in `settings_ini`).  
+- `c_logging` introduced for `vitolog`.  
 
-### Version 1.1.0.1
-- buffered csv writing implemented
-  - cmd 'FlushCsv' (TCP) for immediate writing
-  - buffer_to_write added to settings_ini
-- receive_fullraw() enhanced (read_all, sleep 1ms->5ms)
+---
 
-11.05.2024
+## **Version 1.1.0.1** *(11.05.2024)*  
+- **Buffered CSV writing implemented**:  
+  - New **TCP command**: `FlushCsv` for **immediate writing**.  
+  - `buffer_to_write` option added to `settings_ini`.  
+- **Enhancements in `receive_fullraw()`**:  
+  - `read_all` improved.  
+  - Sleep time increased from **1ms → 5ms** for stability.  
 
+---
 
-## Version 1.1.0.0
-Support of reading 1-wire bus sensors implemented.
+## **Version 1.1.0.0** *(04.05.2024)*  
+- **Support for reading 1-Wire bus sensors implemented**.  
+  - Enables **cheap & easy** temperature measurement/logging.  
+  - Currently supports **DS18B20 (Temperature)** & **DS2423 (4-Channel Counter)**.  
+  - Simple expansion possible.  
+- **Configuration**:  
+  - Address **not used** by Optolink must be selected.  
+  - Entry added to `settings_ini.w1sensors` dictionary.  
+- **Processing**:  
+  - No scaling, byte length, or signed conversion needed.  
+  - All handled inside `read_w1sensor()` function.  
 
-E.g. cheap an nearly zero-effort measuring/logging of additional temperatures possible.
+---
 
-Currently DS18B20 (Temperature) and DS2423 (4-Channel Counter) supported. Easy to expand.
+## **Version 1.1.0.1** *(06.05.2024)*  
+- **Bug fix:** `vitolog` module reference corrected.  
 
-Address not used by Optolink to be selected and entry in settings_ini.w1sensors dict to be added.
-
-No scaling, byte len or signed used (everything done in read_w1sensor function)
-
-04.05.2024
-
-### Version 1.1.0.1
-
-vitolog bug fix (module referece corrected)
-
-06.05.2024
+---
