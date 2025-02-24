@@ -14,7 +14,7 @@
 **Installation**
 * :hammer_and_wrench: [Optolink-Splitter Installation]()
 
-_Optional / Environment_
+**_Optional / Environment_**
 * :robot: [Configure Service / Automated Startup](120-optolinkvs2_switch-automatisch-starten)
 * :desktop_computer: [Fixed Naming for USB Devices](130-Fixed-Naming-of-USB-tty-devices-%E2%80%90-udev-rule)  
 * :file_folder: [Direct Windows/SMB Files Access (SMB)](110-Access-csv's-etc-directly-within-Windows-environment)  
