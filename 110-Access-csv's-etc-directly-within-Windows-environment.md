@@ -1,7 +1,5 @@
-# Setting Up Samba on the Raspberry Pi  
-
-To enable direct file access from a **Windows environment**, you can set up a **Samba file server** on the Raspberry Pi.  
-This allows shared folders to be accessed without requiring additional FTP software.  
+# Direct Windows/SMB Files Access (SMB)  
+To access CSVs and other files directly within the Windows environment without requiring additional FTP software, you can set up a **Samba file server** on the Raspberry Pi. This allows shared folders to be accessed seamlessly from Windows.  
 
 ## Installation & Configuration  
 
