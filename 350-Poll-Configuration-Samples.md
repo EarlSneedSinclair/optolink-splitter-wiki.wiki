@@ -37,6 +37,15 @@ Connect via MQTT with ioBroker
 
 The polling list contains a test area with data points that provide values, but for which I am still looking for the correct value to read, or for which I have not yet found a correspondence on the device.
 
+### Vitocal Vitocal 200-S AWB-E-AC 201.D16 @EarlSneedSinclair
+device-ID: 204d01440000050d
+
+1 heating circuit for underfloor heating, heating buffer cylinder, seperate domestic hot water storage tank
+
+[poll_list.py.txt](https://github.com/user-attachments/files/18942029/poll_list.py.txt)
+
+[homeassistant_entities.json.txt](https://github.com/user-attachments/files/18942033/homeassistant_entities.json.txt)
+
 ## Vitocal Ground-source heatpumps (Vitocal xxx-G)
 Vitotronic 200 WO1C (CU401B_G) 
 ### Vitocal 300-G BWC 301.C16 of @FransOv
