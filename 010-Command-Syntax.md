@@ -1,70 +1,60 @@
-# Command Syntax for polling items in settings_ini
+# Optolink Splitter – Command Syntax Overview  
 
-`poll_items` is a list of tuples where you could add your poll items to. 
+This document provides a detailed overview of the **command syntax** used in the Optolink Splitter.  
+It covers the configuration of **polling items**, the structure of **MQTT & TCP/IP requests**, and the usage of the **ByteBit Filter**.  
 
-These items get polled cyclicly (frequency: `poll_interval`) and get published to MQTT broker and/or written to Viessdata csv.
+## Table of Contents  
 
-## Entry (tuple):
+- [Polling Items in `settings.ini`](#command-syntax-for-polling-items-in-settings_ini)  
+- [MQTT & TCP/IP Command Syntax](#command-syntax-for-requests-via-mqtt-and-tcpip)  
+- [Response Handling](#response-to-requests)  
+- [ByteBit Filter](#bytebit-filter)  
+
+---
+
+# Command Syntax for Polling Items in `settings.ini`  
+
+`poll_items` is a list of tuples where poll items can be added.  
+
+These items are polled cyclically (frequency is defined as `poll_interval`) and are published to the MQTT broker and/or written to the Viessdata CSV.
+
+## Entry (Tuple) Format  
 
 `(<name>, <address>, <length> [, <scale/type> [, <signed>]])`
 
-### name
+### Name  
 
-type: string
- 
-is the name of the datapoint which will get published to MQTT as `{dpname}`.
+**Type:** `string`  
+Defines the name of the datapoint, which is published to MQTT as `{dpname}`.  
 
-### address
+### Address  
 
-type: int
+**Type:** `int`  
+Specifies the address used to read the datapoint value. Can be entered as **hex** (leading `0x`) or **decimal**.  
 
-is the address used to read the datapoint data/value. Can get entered as hex (leading '0x') or decimal.
+### Length  
 
-### length
+**Type:** `int`  
+Specifies the number of bytes to be read.  
 
-type: int
+### Scale/Type  
 
-is the number of bytes to get read
+**Type:** `int`, `float`, or `string` (optional)  
+If omitted, the value is returned as a hex byte string without leading `0x`.  
 
+- **If a number (int, float) is provided:**  
+  The read data is multiplied by the given scale value.  
 
-### scale/type
+- **If a string is provided:**  
+  The following options are supported:  
+  - `'raw'` → Returns the value as a hex byte string without leading `0x`.  
+  - `'vdatetime'` → **Viessmann date/time format (used in Vitodens systems).**  
+  - `'unixtime'` → Interprets bytes as a Unix timestamp.  
+  - `'utf8'` → Interprets bytes as a UTF-8 string.  
+  - `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'` → ByteBit Filter (see [ByteBit Filter](#bytebit-filter)).  
 
-parameter is optional. If ommitted value will get returned as hex byte string without leading '0x'.
-
-type: This parameter can be a number (int, float) or a string. 
-
-* In case of a **number** the read data will get mutiplied by the given scale value.
-
-* In case of a **string**, the following options are implemented:
-
-  - `'raw'`: value will get returned as hex byte string without leading '0x'.
-
-  - `'vdatetime'`: 'stupid' Viessmann date/time (w. Vitodens)
-
-  - `'unixtime'`: bytes interpreted as Unix timestamp
-
-  - `'utf8'`: bytes interpreted as utf8 string 
-
-  - `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`: ByteBit Filter: see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#bytebit-filter)
-
-If ByteBit Filter is used, the item tuple may expand to
-
+If the **ByteBit Filter** is used, the item tuple format extends to:  
 `(<name>, <address>, <length>, <ByteBitFilter> [, <scale/type> [, <signed>]])`
-
-
-### signed
-
-type: bool
-
-defines if numerical data will get converted signed or unsigned. `True` and `true` interpreted as True, anything else interpreted as False (default if ommited)
-
-### poll_cycle
-
-type: int
-
-up from version 1.2.0.0 there is an optional entry to allow the item only getting polled ever x-th poll cycle:
-
-`([poll_cycle,] <name>, <address>, <length> [, <scale/type> [, <signed>]])`
 
 ## Examples
 
@@ -80,42 +70,46 @@ up from version 1.2.0.0 there is an optional entry to allow the item only gettin
 
     (50, "cop", 0x1680, 1, 0.1),
 
-# Command Syntax for Requests via MQTT and TCP/IP
+---
 
-These commands can get used to request reading or writing of values from/to your Optolink device. 
+# Command Syntax for Requests via MQTT and TCP/IP  
 
-The whole command always is a string. Command items/parts are sperated by `;`. 
+These commands allow reading and writing values from/to the **Optolink** device.  
+Commands are formatted as strings, where items/parts are separated by `;`.  
 
-Since it is already a string, ommit further `'` or `"` (even those will be erased on reception). Also empty spaces or line breaks get erased on reception. 
+- **No additional quotes (`'` or `"`)** are needed.  
+- **Whitespace and line breaks** are automatically removed upon reception.  
 
-## Read Requests
+### ⚠ Important Note for TCP/IP Connections  
+When using **PuTTY** or similar software for a TCP/IP connection, the session **must be closed by sending**  
+`exit`
+as a string. PuTTY does not appear to send the **FIN flag** to properly terminate the session when closing.  
 
+## Read Requests  
+
+**Format:**  
 `<command>; <address>; <length> [; <scale/type> [; signed]]`
 
-### command
+### Command  
 
-may be `read` or short `r`
+- `read` (or short `r`)  
 
-### address, length, scale, signed
+### Address, Length, Scale, Signed  
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#address)
+Same as for **Polling Items** (see [here](#command-syntax-for-polling-items-in-settings_ini)).  
 
+## Write Requests (Value)  
 
-## Write Requests (Value)
-
+**Format:**  
 `<command>; <address>; <length>; <value>`
 
-### command
+### Command  
 
-may be `write` or short `w`
+- `write` (or short `w`)  
 
-### address, length
+### Address, Length  
 
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#address)
-
-### value
-
-currently only integers (possible as hex with leading 0x also) as to be written as byte value are supported. So in case of scaled values perform the 'reverse scaling' by yourself. E.g. a setpoint 7.3 scaled by 1/10 has to be written as 73.
+Same as for **Polling Items**.  
 
 ## Write Raw Requests (hex byte string)
 
@@ -131,76 +125,100 @@ may be `writeraw` or short `wraw`
 
 same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#address)
 
-### value
 
-a hex byte string without leading '0x'
+### Value  
 
-## Response to Requests
+Only **integers** are currently supported.  
+- Can be entered as **hex** (with leading `0x`).  
+- If using scaled values, **apply reverse scaling manually**. For example, a setpoint of 7.3, when scaled by 1/10, should be entered as 73.
 
+---
+
+# Response to Requests  
+
+**Format:**  
 `<return_code>; <address>; <value>`
 
-### return_code
+### Return Code  
 
-- 01=success
-- 03=ErrMsg, 15=NACK, 20=UnknB0_Err, 41=STX_Err, AA=HandleLost, FD=PlLen_Err, FE=CRC_Err, FF=TimeOut (all hex)
+- `01` = Success  
+- `03` = Error  
+- `15` = NACK  
+- `20` = Unknown B0 Error  
+- `41` = STX Error  
+- `AA` = Handle Lost  
+- `FD` = Packet Length Error  
+- `FE` = CRC Error  
+- `FF` = Timeout  
 
-data in case of 03 - ErrMsg (as known):
-* 0x01: invalid address
-* 0x04: invalid length
-* 0x21: value out of bounds
+**Error Data (Providing details in case of Code `03` - Error Message):**  
+- `0x01` → Invalid address  
+- `0x04` → Invalid length  
+- `0x21` → Value out of bounds  
 
-writing a read only value is ignored, does not return an error.
+Writing to a **read-only value** is ignored (no error returned).  
 
-### address
+### Address  
 
-the datapoint address of the request
+The address of the requested datapoint.  
 
-### value
+### Value  
 
-the requested (rsp. written) value, or the payload data or full telegram in case of an error
- 
-## Examples
+The requested (or written) value, or the payload data/full telegram in case of an error.  
 
-  - read ambient temperature, scaled with sign:
+## Examples  
+  - **Read ambient temperature (scaled with sign):**
     - cmnd = read;0x0800;2;0.1;true
-    - resp = 1;2048;8.2
+    - resp: 1;2048;8.2
 
-  - read DeviceIdent as raw:
+  - **Read DeviceIdent as raw**
     - cmnd = read;0xf8;8
-    - resp = 1;248;20CB1FC900000114
+    - resp: 1;248;20CB1FC900000114
 
-  - write hotwater temperature setpoint:
+  - **Write hotwater temperature setpoint:**
     - cmnd = write;0x6300;1;45
-    - resp = 1;25344;45
+    - resp: 1;25344;45
 
-  - write heating period monday 08:30-13:00
-    - cmnd = writeraw;0x2000;4368FFFFFFFFFFFF 
-    - resp = 1;8192;4368FFFFFFFFFFFF
+- **Read hot gas temperature (scaled):**  
+  - cmnd: read;0xB40a;3;'b:0:1';0.1
+  - resp: 1;0xB40A;66.4
 
+- **Read room target temperature (scaled, unsigned):**  
+  - cmnd = read;0x2500;22;'b:12:13';0.1;False
+  - resp: 1;0x2500;18.0
 
-# ByteBit Filter
+- **Read Frostgefahr of a Vitodens (raw):**  
+  - cmnd = read;0x2500;22;'b:16:16::raw'
+  - resp: 1;0x2500;00
 
+---
+
+# ByteBit Filter  
+
+**Format:**  
 `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'`
 
-a sub-array of the data bytes starting at `startbyte` to `lastbyte` gets picked. If no `lastbyte` is given, only `startbyte` gets picked.
+Extracts a sub-array from the data bytes.  
 
-if `mask` is given (else missing or empty string) the mask gets applied (bit-wise AND junction) to the picked sub-array. mask can be decimal or hex (leading '0x') integer.
+- **`startbyte` → `lastbyte`** (if omitted, only `startbyte` is extracted).  
+- **`mask` (optional)** → Applies a bitwise AND operation.  
+  - Mask can be **decimal** or **hex** (`0x` prefix).  
+- **`endian` (optional)** → Specifies byte order:  
+  - `'little'` (default for non-masked values).  
+  - `'big'`.  
+  - `'raw'` (returns a hex byte string).  
 
-`endian` might be 'little', 'big', 'raw'. If missing, little is default for non-masked values, raw is default if mask is given. 'raw' causes data being returned as hex byte string without leading '0x'.
+For additional explanation, see [ByteBit Filter Details](https://github.com/philippoo66/optolink-splitter/wiki/015-ByteBit-Filter-additional-explanation).  
 
-additional explaination see [here](https://github.com/philippoo66/optolink-splitter/wiki/015-ByteBit-Filter-additional-explanation)
-
-## Examples
-
-  - read Heissgas temperature of a Vitocal, scaled:
+Examples:
+  - **Read Heissgas temperature of a Vitocal (scaled)**
     - cmnd = read;0xB40a;3;'b:0:1';0.1
-    - resp = 1;0xB40A;66.4
+    - resp: 1;0xB40A;66.4
 
-  - read room target temperature of a Vitodens, scaled without sign:
+  - **Read room target temperature of a Vitodens (scaled without sign)**
     - cmnd = read;0x2500;22;'b:12:13';0.1;False
-    - resp = 1;0x2500;18.0
+    - resp: 1;0x2500;18.0
 
-  - read Frostgefahr of a Vitodens, scaled without sign:
+  - **Read Frostgefahr of a Vitodens (scaled without sign)**
     - cmnd = read;0x2500;22;'b:16:16::raw'
-    - resp = 1;0x2500;00
-
+    - resp: 1;0x2500;00
