@@ -1,4 +1,4 @@
-### Understanding the `vitolog.txt` Output  
+## Understanding the `vitolog.txt` Output  
 
 The `vitolog.txt` file contains the raw communication data from **Vitoconnect/Vitosoft**. This output represents low-level protocol exchanges, which may appear unreadable at first glance but can provide valuable insights for analysis and debugging.  
 
