@@ -1,13 +1,15 @@
 ### Understanding the `vitolog.txt` Output  
 
-If you have enabled the **vitolog** option in `settings.ini`, you might be wondering what the seemingly unreadable content in `vitolog.txt` actually means.  
+The `vitolog.txt` file contains the raw communication data from **Vitoconnect/Vitosoft**. This output represents low-level protocol exchanges, which may appear unreadable at first glance but can provide valuable insights for analysis and debugging.  
+
+To enable this logging, activate the **vitolog** option in `settings.ini`. The output will then be stored in `vitolog.txt`.  
 
 For a detailed breakdown, refer to:  
-
 📄 [Reading vitolog.pdf](https://github.com/user-attachments/files/18722361/Reading.vitolog.pdf)  
 
 Additional insights can be found in **sarnau's documentation**:  
 🔗 [Inside Viessmann Vitosoft - Communication (by sarnau)](https://github.com/sarnau/InsideViessmannVitosoft/blob/main/VitosoftCommunication.md)  
+
 
 The following images illustrate the `vitolog.txt` output:  
 
