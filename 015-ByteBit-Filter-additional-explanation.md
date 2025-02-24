@@ -1,4 +1,4 @@
-# ByteBit Filter – Detailed Explanation  
+# ByteBit Filter
 
 The **ByteBit filter** allows extracting specific byte sequences from raw data and applying transformations such as scaling or bitwise operations.  
 This mechanism is particularly useful for decoding sensor values and status flags from multi-byte data structures.  
