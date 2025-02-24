@@ -45,5 +45,5 @@ More details are available here: [https://www.kompf.de/weather/pionewiremini.htm
    - **Avoid using Optolink addresses that are already assigned to polling items.**  
    - Addresses **>FFFF** can be used since the address is an integer, and 1-Wire does not rely on the VS2 protocol.  
 
-### ⚠ Important Notes  
-- Reading 1-Wire sensors takes significantly longer than reading an Optolink data point.  
+### ⚠ Important Note
+Reading 1-Wire sensors takes significantly longer than reading an Optolink data point.  
