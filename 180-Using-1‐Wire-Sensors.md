@@ -1,11 +1,11 @@
-## Utilizing 1-Wire Sensors in Optolink Splitter
+# Utilizing 1-Wire Sensors in Optolink Splitter
 
 This section describes how to connect and use 1-Wire sensors, such as the **DS18B20 temperature sensor**. The example below shows a typical wiring setup using a **DS18B20 sensor and a Raspberry Pi**.  
 
 ![Raspberry Pi with DS18B20](https://github.com/user-attachments/assets/a03c4f3f-2e95-47cc-9cd6-10740779e4e1)  
 [Image Source: https://www.kompf.de/weather/pionewiremini.html](https://www.kompf.de/weather/pionewiremini.html)  
 
-### Hardware Setup  
+## Hardware Setup  
 
 The DS18B20 sensor uses the **1-Wire protocol**, requiring only a single data line for communication. The standard wiring includes:  
 
@@ -15,11 +15,11 @@ The DS18B20 sensor uses the **1-Wire protocol**, requiring only a single data li
 
 A **4.7kΩ pull-up resistor** should be placed between **VCC and DATA** to ensure stable communication.  
 
-#### Alternative Wiring Option  
+### Alternative Wiring Option  
 The DS18B20 can also be wired with just **1-Wire + GND** instead of the full 3-wire setup.  
 More details are available here: [https://www.kompf.de/weather/pionewiremini.html](https://www.kompf.de/weather/pionewiremini.html).  
 
-### System Configuration  
+## System Configuration  
 
 1. **Enable 1-Wire in the Raspberry Pi Configuration**  
    Add the following line to `/boot/config.txt`:  
@@ -45,5 +45,5 @@ More details are available here: [https://www.kompf.de/weather/pionewiremini.htm
    - **Avoid using Optolink addresses that are already assigned to polling items.**  
    - Addresses **>FFFF** can be used since the address is an integer, and 1-Wire does not rely on the VS2 protocol.  
 
-## ⚠ Important Note
+# ⚠ Important Note
 Reading 1-Wire sensors takes significantly longer than reading an Optolink data point.  
