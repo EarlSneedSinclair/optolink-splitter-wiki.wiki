@@ -66,7 +66,6 @@ ORDER BY Address;
 
 🔹 **Replace `XXXXX`** with the value of **`ecnDatapointType.Address`** for your system.  
 
----
 
 ## Pre-Exported Excel File  
 
