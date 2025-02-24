@@ -97,5 +97,3 @@ This ensures that your device is always assigned the correct port name, preventi
 
 ---
 
-✅ **Your fixed USB device name is now set!** 🎉  
-Let me know if you need further refinements! 🚀😊
