@@ -7,7 +7,7 @@ It covers the configuration of **polling items**, the structure of **MQTT & TCP/
 
 - [Polling Items in `settings.ini`](#command-syntax-for-polling-items-in-settings_ini)  
 - [MQTT & TCP/IP Command Syntax](#command-syntax-for-requests-via-mqtt-and-tcpip)  
-- [Responses to Requests](#response-to-requests)  
+- [Request Responses](#request-responses)  
 - [ByteBit Filter](#bytebit-filter)  
 
 ---
@@ -138,16 +138,18 @@ A **hex byte string** without a leading `0x`.
 
 - **Write hot water temperature setpoint:**  
   cmnd = write;0x6300;1;45
+
   resp: 1;25344;45
 
 - **Write heating period (Monday 08:30-13:00):**  
   cmnd = writeraw;0x2000;4368FFFFFFFFFFFF
+
   resp: 1;8192;4368FFFFFFFFFFFF
   
 
 ---
 
-# Responses to Requests  
+# Request Respones
 
 **Format:**  
 `<return_code>; <address>; <value>`
