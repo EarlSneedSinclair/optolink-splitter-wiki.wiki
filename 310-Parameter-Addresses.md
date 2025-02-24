@@ -6,8 +6,6 @@ There are several repositories available, but **most are incomplete, outdated, o
 A **fairly complete source** is the **Viessmann Vitosoft program database**.  
 However, even this **database is not fully complete** and **contains some errors**.  
 
----
-
 ## Accessing the Vitosoft Database  
 
 The **Vitosoft database** is a **Microsoft SQL** database.  
