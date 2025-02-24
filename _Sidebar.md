@@ -8,11 +8,12 @@
 
 ## Installation & Configuration  
 ### Installation
+* :electric_plug: [Preperation: Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
 * :hammer_and_wrench: [Installation]()
 * :robot: [Configure Service / Automated Startup](120-optolinkvs2_switch-automatisch-starten)
 
 ### Environment  
-* :electric_plug: [Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
+
 * :desktop_computer: [USB Devices: Fixed Naming](130-Fixed-Naming-of-USB-tty-devices-%E2%80%90-udev-rule)  
 * :file_folder: [Direct SMB/Windows Files Access (SMB)](110-Access-csv's-etc-directly-within-Windows-environment)  
 
