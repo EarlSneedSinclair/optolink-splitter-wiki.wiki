@@ -89,9 +89,7 @@ To start `optolinkvs2_switch` **automatically at system startup**, run:
 sudo systemctl enable optolinkvs2_switch
 ```
 
----
-
-## Disable Autostart  
+### Disable Autostart  
 
 To **disable automatic startup**, run:  
 ```bash
