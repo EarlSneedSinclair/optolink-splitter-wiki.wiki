@@ -1,6 +1,6 @@
 ### Connecting 1-Wire Sensors to a Raspberry Pi  
 
-This section describes how to connect and configure 1-Wire sensors, such as the **DS18B20 temperature sensor**, to a Raspberry Pi. The example below shows a typical wiring setup using a **DS18B20 sensor and a Raspberry Pi**.  
+This section describes how to connect and use 1-Wire sensors, such as the **DS18B20 temperature sensor**. The example below shows a typical wiring setup using a **DS18B20 sensor and a Raspberry Pi**.  
 
 ![Raspberry Pi with DS18B20](https://github.com/user-attachments/assets/a03c4f3f-2e95-47cc-9cd6-10740779e4e1)  
 [Image Source: https://www.kompf.de/weather/pionewiremini.html](https://www.kompf.de/weather/pionewiremini.html)  
