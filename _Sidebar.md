@@ -8,14 +8,14 @@
 
 ## Installation & Configuration  
 ### Installation
-1. :electric_plug: [Preperation: Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
-2. :hammer_and_wrench: [Installation]()
-3. :robot: [Optional: Configure Service / Automated Startup](120-optolinkvs2_switch-automatisch-starten)
-
-### Environment  
-
-* :desktop_computer: [USB Devices: Fixed Naming](130-Fixed-Naming-of-USB-tty-devices-%E2%80%90-udev-rule)  
-* :file_folder: [Direct SMB/Windows Files Access (SMB)](110-Access-csv's-etc-directly-within-Windows-environment)  
+ - Preperation<br/>
+   * :electric_plug: [Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)  
+ - **Installation**<br/>
+   * :hammer_and_wrench: [Optolink-Splitter Installation]()
+ - Optional / Environment<br/>
+   * :robot: [Configure Service / Automated Startup](120-optolinkvs2_switch-automatisch-starten)
+   * :desktop_computer: [USB Devices: Fixed Naming](130-Fixed-Naming-of-USB-tty-devices-%E2%80%90-udev-rule)  
+   * :file_folder: [Direct SMB/Windows Files Access (SMB)](110-Access-csv's-etc-directly-within-Windows-environment)  
 
 ### Datapoints  
 * :scroll: [Example Configurations / Poll Lists](350-Poll-Configuration-Samples)  
