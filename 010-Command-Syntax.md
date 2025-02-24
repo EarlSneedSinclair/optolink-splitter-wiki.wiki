@@ -49,6 +49,8 @@ If omitted, the value is returned as a hex byte string without leading `0x`.
   The following options are supported:  
   - `'raw'` → Returns the value as a hex byte string without leading `0x`.  
   - `'vdatetime'` → **Viessmann date/time format (used in Vitodens systems).**  
+    - A non-standard format used by Viessmann devices.  
+    - The exact structure may vary, often requiring additional decoding logic. 
   - `'unixtime'` → Interprets bytes as a Unix timestamp.  
   - `'utf8'` → Interprets bytes as a UTF-8 string.  
   - `'b:<startbyte>[:<lastbyte>[:<mask>:[<endian>]]]'` → ByteBit Filter (see [ByteBit Filter](#bytebit-filter)).  
