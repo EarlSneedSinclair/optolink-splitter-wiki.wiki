@@ -8,7 +8,7 @@ However, even this **database is not fully complete** and **contains some errors
 
 ---
 
-## 📂 Accessing the Vitosoft Database  
+## Accessing the Vitosoft Database  
 
 The **Vitosoft database** is a **Microsoft SQL** database.  
 It can be accessed using **Microsoft SQL Server Management Studio (SSMS)**.  
@@ -70,7 +70,7 @@ ORDER BY Address;
 
 ---
 
-## 📊 Pre-Exported Excel File  
+## Pre-Exported Excel File  
 
 An **Excel file from the Vitosoft application** is available, covering a **selection of Viessmann heating systems**.  
 It includes the **`ecnDatapointType` table** and **query results** for various Viessmann models.  
