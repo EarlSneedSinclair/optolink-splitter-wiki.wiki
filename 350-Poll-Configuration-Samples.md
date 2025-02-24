@@ -1,10 +1,17 @@
-**Attention: Draft Status**
+**⚠️ Note: Work in Progress**
 
-# Here we collect poll configurations in use. Please feel free to add your (tested!) configuration as well!
+# Poll Configuration Collection (Please Contribute!)
 
-`entities.json` files are meant to get used with create_entities.py script for creating the entities in Home Assistant according to the related `poll_list.py` 
+This is a collection of **poll configurations currently active among
+our users**. Feel free to add your **tested** configuration!
 
-_**Always name/rename files to/from (add/remove extension) .txt since .py and .json are not supported.**_
+`homeassistant_entities.json` files are intended for use with the
+`create_entities.py` script, which generates Home Assistant entities
+based on the corresponding `poll_list.py`. See details in the
+[Wiki](https://github.com/philippoo66/optolink-splitter/wiki/210-Home-Assistant-Integration-of-Optolink%E2%80%90Splitter).
+
+_**Always name or rename files by adding or removing the `.txt`
+extension, as `.py` and `.json` files are not supported.**_
 
 # Vitocal Heatpumps
 ## Vitocal Monobloc Air-source heatpumps (Vitocal xxx-A)
