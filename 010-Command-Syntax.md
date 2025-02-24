@@ -127,7 +127,6 @@ Only **integers** are currently supported.
   - cmnd = write;0x6300;1;45
   - resp: 1;25344;45
 
----
 
 ## Write Raw Requests (Hex Byte String)  
 
@@ -225,7 +224,7 @@ Extracts a sub-array from the data bytes.
 
 For additional explanation, see [ByteBit Filter Details](https://github.com/philippoo66/optolink-splitter/wiki/015-ByteBit-Filter-additional-explanation).  
 
-Examples:
+## Examples:
   - **Read Heissgas temperature of a Vitocal (scaled)**
     - cmnd = read;0xB40a;3;'b:0:1';0.1
     - resp: 1;0xB40A;66.4
