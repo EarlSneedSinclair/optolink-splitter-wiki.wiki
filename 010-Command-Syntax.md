@@ -20,7 +20,9 @@ These items are polled cyclically (frequency is defined as `poll_interval`) and 
 
 ## Entry (Tuple) Format  
 
-`(<name>, <address>, <length> [, <scale/type> [, <signed>]])`
+`
+(<name>, <address>, <length> [, <scale/type> [, <signed>]])
+`
 
 ### Name  
 
