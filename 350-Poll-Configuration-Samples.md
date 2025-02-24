@@ -13,6 +13,28 @@ based on the corresponding `poll_list.py`. See details in the
 _**Always name or rename files by adding or removing the `.txt`
 extension, as `.py` and `.json` files are not supported.**_
 
+
+# Table of Contents
+- [Vitocal Heatpumps](#vitocal-heatpumps)
+  - [Vitocal Monobloc Air-source heatpumps (Vitocal xxx-A)](#vitocal-monobloc-air-source-heatpumps-vitocal-xxx-a)
+    - [Vitocal 200-A AWO-E-AC 201.A16 @lellem](#vitocal-200-a-awo-e-ac-201a16-lellem)
+  - [Vitocal Split Air-source heatpumps (Vitocal xxx-S)](#vitocal-split-air-source-heatpumps-vitocal-xxx-s)
+    - [Vitocal 222-S AWBT-E-AC 221.C16 mit Vitovent 200-W H22S A300 @ChrisOertel](#vitocal-222-s-awbt-e-ac-221c16-mit-vitovent-200-w-h22s-a300-chrisoertel)
+    - [Vitocal 200-S AWB-E-AC 201.D16 @EarlSneedSinclair](#vitocal-200-s-awb-e-ac-201d16-earlsneedsinclair)
+  - [Vitocal Ground-source heatpumps (Vitocal xxx-G)](#vitocal-ground-source-heatpumps-vitocal-xxx-g)
+    - [Vitocal 300-G BWC 301.C16 of @FransOv](#vitocal-300-g-bwc-301c16-of-fransov)
+- [Vitocaldens Hybrid Heaters](#vitocaldens-hybrid-heaters)
+  - [Vitocaldens 222-F A.26 of @floh2307](#vitocaldens-222-f-a26-of-floh2307)
+- [Vitodens & Vitocrossal Gas Heaters](#vitodens--vitocrossal-gas-heaters)
+  - [Vitodens 200](#vitodens-200)
+  - [Vitodens 300](#vitodens-300)
+    - [Vitodens 300-W B3HB 19kW of @philippoo66](#vitodens-300-w-b3hb-19kw-of-philippoo66)
+  - [Vitocrossal](#vitocrossal)
+
+
+***
+
+
 # Vitocal Heatpumps
 ## Vitocal Monobloc Air-source heatpumps (Vitocal xxx-A)
 Vitotronic 200 WO1C (CU401B_A)
