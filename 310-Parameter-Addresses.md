@@ -79,5 +79,5 @@ It includes the **`ecnDatapointType` table** and **query results** for various V
 [Viessmann.Parameter.Adresses.xlsx](https://github.com/user-attachments/files/18704533/Viessmann.Parameter.Adresses.xlsx)  
 
 
-_Alternatively, see polling lists shared by other users:  _
+_Alternatively, see polling lists shared by other users:_
 🔗 [Polling List Samples](https://github.com/philippoo66/optolink-splitter/wiki/350-Poll-Configuration-Samples)  
