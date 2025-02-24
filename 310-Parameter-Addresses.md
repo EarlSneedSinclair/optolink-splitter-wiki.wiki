@@ -1,35 +1,83 @@
-Finding the correct parameter adresses is the most time consuming task in interfacing with Optolink. There are several repositories that can be accessed, but most are not quite complete and/or somewhat outdated. A fairly complete source is the database of the Vitosoft program, although this database also is not complete and does contain some errors. The database is a Microsft SQL database that can be accessed with the Microsoft SQL Server Management Studio. 
-A query to get a list of parameter adresses and associated information for a specific device type is:
+# Finding the Correct Parameter Addresses  
+
+Finding the correct **parameter addresses** is the most time-consuming task when interfacing with **Optolink**.  
+There are several repositories available, but **most are incomplete, outdated, or contain errors**.  
+
+A **fairly complete source** is the **Viessmann Vitosoft program database**.  
+However, even this **database is not fully complete** and **contains some errors**.  
+
+---
+
+## 📂 Accessing the Vitosoft Database  
+
+The **Vitosoft database** is a **Microsoft SQL** database.  
+It can be accessed using **Microsoft SQL Server Management Studio (SSMS)**.  
+
+To retrieve a **list of parameter addresses** and related information for a specific **device type**, use the following SQL query:  
+
 ```sql
-select dp.Address as Model, 
-et.Address as Parameter, 
-substring(et.address,charindex('~',et.address)+1,6) Address, 
-et.Conversion, 
-case et.Type when 1 then 'R' when 2 then 'R'when 3 then'R/W' else '' end ReadWrite,
-ete.ByteLength, et.DefaultValue, 
-ev.Unit, ev.Stepping, ev.DataType, ev.ValuePrecision, ev.LowerBorder, ev.UpperBorder, 
-STRING_AGG(ev.EnumAddressValue,',') WITHIN GROUP (ORDER BY ev.EnumAddressValue ASC) as 'Values', 
-STRING_AGG(ev.Description,',') WITHIN GROUP (ORDER BY ev.EnumAddressValue ASC) as 'Descriptions'
-from ecnDeviceTypeDataPointTypeLink dev 
-join ecnDatapointType dp on dev.DataPointTypeId=dp.Id 
-join ecnDataPointTypeEventTypeLink dpe on dp.Id=dpe.DataPointTypeId
-join ecnEventType et on et.id=dpe.EventTypeId
-left outer join ecnEventTypeEventValueTypeLink etvl on etvl.EventTypeId=et.Id
-left outer join ecnEventValueType ev on etvl.EventValueId=ev.Id
-left outer join [vsmEventTypeExtension] ete on ete.EventTypeId=et.Id
-where dp.Address='XXXXX'
-group by et.Address, dp.Address,
- substring(et.address,charindex('~',et.address)+1,6),
- et.Conversion, case et.Type when 1 then 'R' when 2 then 'R'when 3 then'R/W' else '' end,
- ete.ByteLength, et.DefaultValue, ev.Unit, ev.Stepping, ev.DataType, ev.ValuePrecision, ev.LowerBorder, ev.UpperBorder
-order by Address
+SELECT 
+  dp.Address AS Model, 
+  et.Address AS Parameter, 
+  SUBSTRING(et.address, CHARINDEX('~', et.address) + 1, 6) AS Address, 
+  et.Conversion, 
+  CASE et.Type 
+    WHEN 1 THEN 'R' 
+    WHEN 2 THEN 'R' 
+    WHEN 3 THEN 'R/W' 
+    ELSE '' 
+  END AS ReadWrite,
+  ete.ByteLength, 
+  et.DefaultValue, 
+  ev.Unit, 
+  ev.Stepping, 
+  ev.DataType, 
+  ev.ValuePrecision, 
+  ev.LowerBorder, 
+  ev.UpperBorder, 
+  STRING_AGG(ev.EnumAddressValue, ',') WITHIN GROUP (ORDER BY ev.EnumAddressValue ASC) AS 'Values', 
+  STRING_AGG(ev.Description, ',') WITHIN GROUP (ORDER BY ev.EnumAddressValue ASC) AS 'Descriptions'
+FROM ecnDeviceTypeDataPointTypeLink dev 
+JOIN ecnDatapointType dp ON dev.DataPointTypeId = dp.Id 
+JOIN ecnDataPointTypeEventTypeLink dpe ON dp.Id = dpe.DataPointTypeId
+JOIN ecnEventType et ON et.Id = dpe.EventTypeId
+LEFT OUTER JOIN ecnEventTypeEventValueTypeLink etvl ON etvl.EventTypeId = et.Id
+LEFT OUTER JOIN ecnEventValueType ev ON etvl.EventValueId = ev.Id
+LEFT OUTER JOIN [vsmEventTypeExtension] ete ON ete.EventTypeId = et.Id
+WHERE dp.Address = 'XXXXX'
+GROUP BY 
+  et.Address, dp.Address,
+  SUBSTRING(et.address, CHARINDEX('~', et.address) + 1, 6),
+  et.Conversion, 
+  CASE et.Type 
+    WHEN 1 THEN 'R' 
+    WHEN 2 THEN 'R' 
+    WHEN 3 THEN 'R/W' 
+    ELSE '' 
+  END,
+  ete.ByteLength, 
+  et.DefaultValue, 
+  ev.Unit, 
+  ev.Stepping, 
+  ev.DataType, 
+  ev.ValuePrecision, 
+  ev.LowerBorder, 
+  ev.UpperBorder
+ORDER BY Address;
 ```
-Where XXXXX is the value of ecnDatapointType .Address for your system
 
-Attached is an Excel file with the ecnDatapointType table and the results of the query for a selection of systems.
+🔹 **Replace `XXXXX`** with the value of **`ecnDatapointType.Address`** for your system.  
 
-[Viessmann.Parameter.Adresses.xlsx](https://github.com/user-attachments/files/18704533/Viessmann.Parameter.Adresses.xlsx)
+---
+
+## 📊 Pre-Exported Excel File  
+
+An **Excel file from the Vitosoft application** is available, covering a **selection of Viessmann heating systems**.  
+It includes the **`ecnDatapointType` table** and **query results** for various Viessmann models.  
+
+📂 **Download:**  
+[Viessmann.Parameter.Adresses.xlsx](https://github.com/user-attachments/files/18704533/Viessmann.Parameter.Adresses.xlsx)  
 
 
-
-Find samples of polling lists here: https://github.com/philippoo66/optolink-splitter/wiki/350-Poll-Configuration-Samples
+_Alternatively, see polling lists shared by other users:  _
+🔗 [Polling List Samples](https://github.com/philippoo66/optolink-splitter/wiki/350-Poll-Configuration-Samples)  
