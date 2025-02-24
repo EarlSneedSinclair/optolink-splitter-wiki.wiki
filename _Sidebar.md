@@ -2,9 +2,9 @@
 
 * [:house: Home](Home)  
 
-## Installation & Configuration  
-### Installation
-**Preperation**
+# Installation & Configuration  
+## Installation
+### Preperation
 * :electric_plug: [Serial Port Configuration](https://github.com/EarlSneedSinclair/optolink-splitter/wiki/050-Prepare:-enable-serial-port,-disable-serial-console)
 
 **Installation**
