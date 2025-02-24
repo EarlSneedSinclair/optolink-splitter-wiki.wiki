@@ -1,4 +1,4 @@
-# Wiki Navigation  
+# :pin: Navigation  
 
 * [:house: Home](Home)  
 
