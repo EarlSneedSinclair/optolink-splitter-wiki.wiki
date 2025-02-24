@@ -37,7 +37,7 @@ To access CSVs and other files directly within the Windows environment without r
    hostname -I
    ```
 
-### Accessing the Shared Folder in Windows  
+## Accessing the Shared Folder in Windows  
 
 1. Open **File Explorer** on your Windows machine.  
 2. In the address bar, type:  
