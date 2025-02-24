@@ -27,7 +27,7 @@
 
 ## Optolink-Splitter Usage  
 * [:computer: Command Syntax](010-Command-Syntax)  
-* [:1234: ByteBit Filter](015-ByteBit-Filter-additional-explanation)
+* [:1234: ByteBit Filter Examples](015-ByteBit-Filter-additional-explanation)
 
 ## Smart Home Integration  
 * [:house: Home Assistant](210-Home-Assistant-Integration-of-Optolink%E2%80%90Splitter)  
