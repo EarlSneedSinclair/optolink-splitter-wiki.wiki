@@ -1,13 +1,22 @@
-Achtung: bei virtual environmet see [here](https://github.com/philippoo66/optolink-splitter/wiki/510-error:-externally%E2%80%90managed%E2%80%90environment-%E2%80%90%E2%80%90-venv#if-you-like-to-start-optolink-splitter-as-a-service)
+# Configure Service / Automated Startup  
 
-## optolinkvs2_switch als Service
+⚠ **Important:** If you are using a **virtual environment**, refer to this guide:  
+[Error: Externally Managed Environment – venv](https://github.com/philippoo66/optolink-splitter/wiki/510-error:-externally%E2%80%90managed%E2%80%90environment-%E2%80%90%E2%80%90-venv#if-you-like-to-start-optolink-splitter-as-a-service).  
 
-Erstelle eine Dienstdatei für dein Skript. Öffne dazu eine Terminal-Sitzung und führe den folgenden Befehl aus:
+---
 
-    sudo nano /etc/systemd/system/optolinkvs2_switch.service
+## Running `optolinkvs2_switch` as a Service  
 
-Füge den folgenden Inhalt in die Dienstdatei ein (Pfade anpassen und ggf User!):
+To run `optolinkvs2_switch.py` automatically as a **systemd service**, follow these steps:
 
+### 1️⃣ Create a Service File  
+
+Open a terminal and execute:  
+```bash
+sudo nano /etc/systemd/system/optolinkvs2_switch.service
+```
+
+Paste the following content into the file **(adjust paths and user if necessary!):**  
 ```
 [Unit]
 Description=OptolinkVS2 Switch Service
@@ -20,47 +29,84 @@ WorkingDirectory=/home/pi/optolink-splitter/
 Restart=always
 RestartSec=3
 User=pi
-# fuer Augabe auf dem Bildschirm
+# To output logs directly to the terminal:
 #StandardOutput=tty
 #StandardError=tty
 
 [Install]
 WantedBy=multi-user.target
 ```
-(solltest du eine zusätzliche Verzögerung benötigen, bsw. um auf eine WLAN Verbindung zu warten, versuche es mit `ExecStartPre=/bin/sleep 30` in der Service Section.)
 
-Datei speichern!
+💡 **Need an extra delay?**  
+If your system needs to wait for a **Wi-Fi connection**, add this line under `[Service]`:  
+```
+ExecStartPre=/bin/sleep 30
+```
 
-Dann Systemd-Konfiguration neu zu laden:
+Save the file and exit!
 
-    sudo systemctl daemon-reload
+---
 
-Starte den Service: Verwende den folgenden Befehl, um den Dienst zu starten:
+### 2️⃣ Reload Systemd Configuration  
 
-    sudo systemctl start optolinkvs2_switch
+```bash
+sudo systemctl daemon-reload
+```
 
-um den Service zu stoppen folgender Befehl:
+---
 
-    sudo systemctl stop optolinkvs2_switch
+### 3️⃣ Start the Service  
 
-um den Dienst zu re-starten (bsw. nach Änderung in der settings_ini):
+```bash
+sudo systemctl start optolinkvs2_switch
+```
 
-    sudo systemctl restart optolinkvs2_switch
+---
 
-Überprüfe den Status des Dienstes: 
+### 4️⃣ Manage the Service  
 
-    sudo systemctl status optolinkvs2_switch
+**Stop the service:**  
+```bash
+sudo systemctl stop optolinkvs2_switch
+```
 
-## Dienst automatisch beim Systemstart starten:
-    sudo systemctl enable optolinkvs2_switch
+**Restart the service** (e.g., after modifying `settings.ini`):  
+```bash
+sudo systemctl restart optolinkvs2_switch
+```
 
-Autostart aufheben:
+**Check the service status:**  
+```bash
+sudo systemctl status optolinkvs2_switch
+```
 
-    sudo systemctl disable optolinkvs2_switch
+---
 
-## Systemjournal nach Informationen durchsuchen:
+## Enable Service on Boot  
 
-    journalctl -u optolinkvs2_switch.service [-f]
+To start `optolinkvs2_switch` **automatically at system startup**, run:  
+```bash
+sudo systemctl enable optolinkvs2_switch
+```
 
+---
 
+## Disable Autostart  
 
+To **disable automatic startup**, run:  
+```bash
+sudo systemctl disable optolinkvs2_switch
+```
+
+---
+
+## View Service Logs  
+
+To check logs for debugging:  
+```bash
+journalctl -u optolinkvs2_switch.service
+```
+To **continuously watch logs** in real-time:  
+```bash
+journalctl -u optolinkvs2_switch.service -f
+```
