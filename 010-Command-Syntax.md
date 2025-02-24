@@ -188,29 +188,21 @@ The address of the requested datapoint.
 The requested (or written) value, or the payload data/full telegram in case of an error.  
 
 ## Examples  
-  - **Read ambient temperature (scaled with sign):**
+  - Read ambient temperature, scaled with sign:
     - cmnd = read;0x0800;2;0.1;true
     - resp: 1;2048;8.2
 
-  - **Read DeviceIdent as raw**
+  - Read DeviceIdent as raw:
     - cmnd = read;0xf8;8
     - resp: 1;248;20CB1FC900000114
 
-  - **Write hotwater temperature setpoint:**
+  - Write hotwater temperature setpoint:
     - cmnd = write;0x6300;1;45
     - resp: 1;25344;45
 
-- **Read hot gas temperature (scaled):**  
-  - cmnd: read;0xB40a;3;'b:0:1';0.1
-  - resp: 1;0xB40A;66.4
-
-- **Read room target temperature (scaled, unsigned):**  
-  - cmnd = read;0x2500;22;'b:12:13';0.1;False
-  - resp: 1;0x2500;18.0
-
-- **Read Frostgefahr of a Vitodens (raw):**  
-  - cmnd = read;0x2500;22;'b:16:16::raw'
-  - resp: 1;0x2500;00
+  - Write heating period monday 08:30-13:00
+    - cmnd = writeraw;0x2000;4368FFFFFFFFFFFF 
+    - resp: 1;8192;4368FFFFFFFFFFFF
 
 ---
 
