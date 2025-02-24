@@ -111,27 +111,6 @@ Same as for **Polling Items** (see [here](#command-syntax-for-polling-items-in-s
 
 Same as for **Polling Items**.  
 
-## Write Raw Requests (hex byte string)
-
-`<command>; <address>; <value>`
-
-This is used to write 'complex' data points.
-
-### command
-
-may be `writeraw` or short `wraw`
-
-### address
-
-same as for polling items, see [here](https://github.com/philippoo66/optolink-splitter/wiki/010-Command-Syntax#address)
-
-
-### Value  
-
-Only **integers** are currently supported.  
-- Can be entered as **hex** (with leading `0x`).  
-- If using scaled values, **apply reverse scaling manually**. For example, a setpoint of 7.3, when scaled by 1/10, should be entered as 73.
-
 ---
 
 ## Write Raw Requests (Hex Byte String)  
