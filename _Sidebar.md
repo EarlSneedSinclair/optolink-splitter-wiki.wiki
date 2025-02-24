@@ -1,7 +1,7 @@
 # :pushpin: Navigation  
 
 * [:house: Home](Home)
-* [:label: Version Log](990-Version-Log)  
+* [:label: Optolink-Splitter Version Log](990-Version-Log)  
 
 ## Installation & Configuration  
 ### Installation
